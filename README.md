@@ -1,5 +1,10 @@
 # UAE Compliance Crosswalk
 
+[![CI](https://github.com/cybercom0101/uae-compliance-crosswalk/actions/workflows/ci.yml/badge.svg)](https://github.com/cybercom0101/uae-compliance-crosswalk/actions/workflows/ci.yml)
+[![Live site](https://img.shields.io/badge/demo-live-blue.svg)](https://cybercom0101.github.io/uae-compliance-crosswalk/)
+[![Controls](https://img.shields.io/badge/controls-296-informational.svg)](#whats-in-the-data)
+[![License](https://img.shields.io/badge/license-CC%20BY%204.0%20%2B%20MIT-green.svg)](LICENSE)
+
 A control-level crosswalk of four UAE cyber security frameworks, all anchored to ISO/IEC 27001:2022:
 
 | Framework | Version | Controls | ISO mapping |

@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    name: build and verify the crosswalk is reproducible
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rebuild the crosswalk from sources/ and mappings/
+        # build.py fails loudly if any control is unmapped or any ISO ref is unknown
+        run: python3 scripts/build.py
+      - name: Verify the committed data matches the rebuild
+        run: git diff --exit-code -- data/ index.html
+      - name: Validate every JSON file parses
+        run: |
+          python3 - <<'PY'
+          import json, glob
+          for f in glob.glob("data/*.json") + glob.glob("sources/*.json"):
+              json.load(open(f))
+          print("all JSON valid")
+          PY
