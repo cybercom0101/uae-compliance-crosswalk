@@ -1,0 +1,14 @@
+control,title,summary,iso_refs,coverage,note
+Art 8.1.1,ICT risk identification and assessment,Policies and systems for identifying and assessing ICT risk,C.6.1.2;C.8.2,full,
+Art 8.1.2,ICT risk mitigation,"Mitigation proportionate to assessed risk, covering cybersecurity, response and recovery, change and incident management",C.6.1.3;C.8.3;A.5.1,full,
+Art 8.1.3,Monitoring and testing of controls,Regular monitoring and testing of mitigating measures,C.9.1;A.5.35;A.8.8,full,
+Art 8.1.4,Proactive risk management,"Ongoing, proactive management of ICT and cybersecurity risk",C.10.1;A.5.7,full,
+Art 8.3,ICT infrastructure,"Infrastructure that preserves integrity, confidentiality and availability and meets current and projected demand, including under stress",A.8.6;A.8.14;A.8.20,full,
+Art 8.5,"Protect, detect, respond, recover","Protection, detection, response and recovery programmes",A.8.7;A.8.16;A.5.24;A.5.29;A.5.30,full,
+Art 8.6.3,ICT security measures,"Policy covers access control, identity management, critical asset protection, network and physical security, vulnerability testing and classification",A.5.9;A.5.12;A.5.15;A.5.16;A.7.1;A.8.8;A.8.20,full,
+Art 8.6.6,ICT operations,Change management and patch management,A.8.8;A.8.32,full,
+Art 8.6.7,"Incident response, BCP and DR plans","Incident response, business continuity and disaster recovery plans",A.5.24;A.5.26;A.5.29;A.5.30;A.8.13;A.8.14,full,
+Art 8.7.3,Threat and vulnerability intelligence,Act on intelligence about threats and vulnerabilities,A.5.7;A.8.8,full,
+Art 8.8,Obsolete and unsupported technology,Renew or retire obsolete and unsupported hardware and software,A.5.9;A.8.8;A.8.19,partial,ISO has no explicit end-of-life control
+Art 8.9,Master System of Record in the UAE,Keep the Master System of Record within the UAE,A.5.31,gap,Data localisation is regulator-specific
+Art 8.10,UAE ICT and cyber regulations,"Comply with UAE ICT and cybersecurity regulations, for example the UAE IA Regulation",A.5.31,partial,Points to UAE IA; see the UAE IA columns

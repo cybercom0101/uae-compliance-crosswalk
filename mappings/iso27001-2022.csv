@@ -1,0 +1,119 @@
+ref,kind,theme,title
+C.4.1,clause,Context of the organization,Understanding the organization and its context
+C.4.2,clause,Context of the organization,Understanding the needs and expectations of interested parties
+C.4.3,clause,Context of the organization,Determining the scope of the ISMS
+C.4.4,clause,Context of the organization,Information security management system
+C.5.1,clause,Leadership,Leadership and commitment
+C.5.2,clause,Leadership,Policy
+C.5.3,clause,Leadership,"Organizational roles, responsibilities and authorities"
+C.6.1.1,clause,Planning,Actions to address risks and opportunities - general
+C.6.1.2,clause,Planning,Information security risk assessment
+C.6.1.3,clause,Planning,Information security risk treatment
+C.6.2,clause,Planning,Information security objectives and planning to achieve them
+C.6.3,clause,Planning,Planning of changes
+C.7.1,clause,Support,Resources
+C.7.2,clause,Support,Competence
+C.7.3,clause,Support,Awareness
+C.7.4,clause,Support,Communication
+C.7.5,clause,Support,Documented information
+C.8.1,clause,Operation,Operational planning and control
+C.8.2,clause,Operation,Information security risk assessment
+C.8.3,clause,Operation,Information security risk treatment
+C.9.1,clause,Performance evaluation,"Monitoring, measurement, analysis and evaluation"
+C.9.2,clause,Performance evaluation,Internal audit
+C.9.3,clause,Performance evaluation,Management review
+C.10.1,clause,Improvement,Continual improvement
+C.10.2,clause,Improvement,Nonconformity and corrective action
+A.5.1,control,Organizational,Policies for information security
+A.5.2,control,Organizational,Information security roles and responsibilities
+A.5.3,control,Organizational,Segregation of duties
+A.5.4,control,Organizational,Management responsibilities
+A.5.5,control,Organizational,Contact with authorities
+A.5.6,control,Organizational,Contact with special interest groups
+A.5.7,control,Organizational,Threat intelligence
+A.5.8,control,Organizational,Information security in project management
+A.5.9,control,Organizational,Inventory of information and other associated assets
+A.5.10,control,Organizational,Acceptable use of information and other associated assets
+A.5.11,control,Organizational,Return of assets
+A.5.12,control,Organizational,Classification of information
+A.5.13,control,Organizational,Labelling of information
+A.5.14,control,Organizational,Information transfer
+A.5.15,control,Organizational,Access control
+A.5.16,control,Organizational,Identity management
+A.5.17,control,Organizational,Authentication information
+A.5.18,control,Organizational,Access rights
+A.5.19,control,Organizational,Information security in supplier relationships
+A.5.20,control,Organizational,Addressing information security within supplier agreements
+A.5.21,control,Organizational,Managing information security in the ICT supply chain
+A.5.22,control,Organizational,"Monitoring, review and change management of supplier services"
+A.5.23,control,Organizational,Information security for use of cloud services
+A.5.24,control,Organizational,Information security incident management planning and preparation
+A.5.25,control,Organizational,Assessment and decision on information security events
+A.5.26,control,Organizational,Response to information security incidents
+A.5.27,control,Organizational,Learning from information security incidents
+A.5.28,control,Organizational,Collection of evidence
+A.5.29,control,Organizational,Information security during disruption
+A.5.30,control,Organizational,ICT readiness for business continuity
+A.5.31,control,Organizational,"Legal, statutory, regulatory and contractual requirements"
+A.5.32,control,Organizational,Intellectual property rights
+A.5.33,control,Organizational,Protection of records
+A.5.34,control,Organizational,Privacy and protection of PII
+A.5.35,control,Organizational,Independent review of information security
+A.5.36,control,Organizational,"Compliance with policies, rules and standards for information security"
+A.5.37,control,Organizational,Documented operating procedures
+A.6.1,control,People,Screening
+A.6.2,control,People,Terms and conditions of employment
+A.6.3,control,People,"Information security awareness, education and training"
+A.6.4,control,People,Disciplinary process
+A.6.5,control,People,Responsibilities after termination or change of employment
+A.6.6,control,People,Confidentiality or non-disclosure agreements
+A.6.7,control,People,Remote working
+A.6.8,control,People,Information security event reporting
+A.7.1,control,Physical,Physical security perimeters
+A.7.2,control,Physical,Physical entry
+A.7.3,control,Physical,"Securing offices, rooms and facilities"
+A.7.4,control,Physical,Physical security monitoring
+A.7.5,control,Physical,Protecting against physical and environmental threats
+A.7.6,control,Physical,Working in secure areas
+A.7.7,control,Physical,Clear desk and clear screen
+A.7.8,control,Physical,Equipment siting and protection
+A.7.9,control,Physical,Security of assets off-premises
+A.7.10,control,Physical,Storage media
+A.7.11,control,Physical,Supporting utilities
+A.7.12,control,Physical,Cabling security
+A.7.13,control,Physical,Equipment maintenance
+A.7.14,control,Physical,Secure disposal or re-use of equipment
+A.8.1,control,Technological,User endpoint devices
+A.8.2,control,Technological,Privileged access rights
+A.8.3,control,Technological,Information access restriction
+A.8.4,control,Technological,Access to source code
+A.8.5,control,Technological,Secure authentication
+A.8.6,control,Technological,Capacity management
+A.8.7,control,Technological,Protection against malware
+A.8.8,control,Technological,Management of technical vulnerabilities
+A.8.9,control,Technological,Configuration management
+A.8.10,control,Technological,Information deletion
+A.8.11,control,Technological,Data masking
+A.8.12,control,Technological,Data leakage prevention
+A.8.13,control,Technological,Information backup
+A.8.14,control,Technological,Redundancy of information processing facilities
+A.8.15,control,Technological,Logging
+A.8.16,control,Technological,Monitoring activities
+A.8.17,control,Technological,Clock synchronization
+A.8.18,control,Technological,Use of privileged utility programs
+A.8.19,control,Technological,Installation of software on operational systems
+A.8.20,control,Technological,Networks security
+A.8.21,control,Technological,Security of network services
+A.8.22,control,Technological,Segregation of networks
+A.8.23,control,Technological,Web filtering
+A.8.24,control,Technological,Use of cryptography
+A.8.25,control,Technological,Secure development life cycle
+A.8.26,control,Technological,Application security requirements
+A.8.27,control,Technological,Secure system architecture and engineering principles
+A.8.28,control,Technological,Secure coding
+A.8.29,control,Technological,Security testing in development and acceptance
+A.8.30,control,Technological,Outsourced development
+A.8.31,control,Technological,"Separation of development, test and production environments"
+A.8.32,control,Technological,Change management
+A.8.33,control,Technological,Test information
+A.8.34,control,Technological,Protection of information systems during audit testing

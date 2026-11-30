@@ -1,0 +1,293 @@
+{
+ "key": "cbuae",
+ "name": "CBUAE",
+ "full": "CBUAE Operational Risk Management Regulation, Article 8 ICT and Cybersecurity Management",
+ "version": "C 1/2026 (in force 14 Sep 2026)",
+ "publisher": "Central Bank of the UAE",
+ "controls": [
+  {
+   "id": "Art 8.1.1",
+   "title": "ICT risk identification and assessment",
+   "summary": "Policies and systems for identifying and assessing ICT risk",
+   "iso": [
+    {
+     "ref": "C.6.1.2",
+     "source": "community"
+    },
+    {
+     "ref": "C.8.2",
+     "source": "community"
+    }
+   ],
+   "coverage": "full",
+   "notes": []
+  },
+  {
+   "id": "Art 8.1.2",
+   "title": "ICT risk mitigation",
+   "summary": "Mitigation proportionate to assessed risk, covering cybersecurity, response and recovery, change and incident management",
+   "iso": [
+    {
+     "ref": "C.6.1.3",
+     "source": "community"
+    },
+    {
+     "ref": "C.8.3",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.1",
+     "source": "community"
+    }
+   ],
+   "coverage": "full",
+   "notes": []
+  },
+  {
+   "id": "Art 8.1.3",
+   "title": "Monitoring and testing of controls",
+   "summary": "Regular monitoring and testing of mitigating measures",
+   "iso": [
+    {
+     "ref": "C.9.1",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.35",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.8",
+     "source": "community"
+    }
+   ],
+   "coverage": "full",
+   "notes": []
+  },
+  {
+   "id": "Art 8.1.4",
+   "title": "Proactive risk management",
+   "summary": "Ongoing, proactive management of ICT and cybersecurity risk",
+   "iso": [
+    {
+     "ref": "C.10.1",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.7",
+     "source": "community"
+    }
+   ],
+   "coverage": "full",
+   "notes": []
+  },
+  {
+   "id": "Art 8.3",
+   "title": "ICT infrastructure",
+   "summary": "Infrastructure that preserves integrity, confidentiality and availability and meets current and projected demand, including under stress",
+   "iso": [
+    {
+     "ref": "A.8.6",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.14",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.20",
+     "source": "community"
+    }
+   ],
+   "coverage": "full",
+   "notes": []
+  },
+  {
+   "id": "Art 8.5",
+   "title": "Protect, detect, respond, recover",
+   "summary": "Protection, detection, response and recovery programmes",
+   "iso": [
+    {
+     "ref": "A.8.7",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.16",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.24",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.29",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.30",
+     "source": "community"
+    }
+   ],
+   "coverage": "full",
+   "notes": []
+  },
+  {
+   "id": "Art 8.6.3",
+   "title": "ICT security measures",
+   "summary": "Policy covers access control, identity management, critical asset protection, network and physical security, vulnerability testing and classification",
+   "iso": [
+    {
+     "ref": "A.5.9",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.12",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.15",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.16",
+     "source": "community"
+    },
+    {
+     "ref": "A.7.1",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.8",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.20",
+     "source": "community"
+    }
+   ],
+   "coverage": "full",
+   "notes": []
+  },
+  {
+   "id": "Art 8.6.6",
+   "title": "ICT operations",
+   "summary": "Change management and patch management",
+   "iso": [
+    {
+     "ref": "A.8.8",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.32",
+     "source": "community"
+    }
+   ],
+   "coverage": "full",
+   "notes": []
+  },
+  {
+   "id": "Art 8.6.7",
+   "title": "Incident response, BCP and DR plans",
+   "summary": "Incident response, business continuity and disaster recovery plans",
+   "iso": [
+    {
+     "ref": "A.5.24",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.26",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.29",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.30",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.13",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.14",
+     "source": "community"
+    }
+   ],
+   "coverage": "full",
+   "notes": []
+  },
+  {
+   "id": "Art 8.7.3",
+   "title": "Threat and vulnerability intelligence",
+   "summary": "Act on intelligence about threats and vulnerabilities",
+   "iso": [
+    {
+     "ref": "A.5.7",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.8",
+     "source": "community"
+    }
+   ],
+   "coverage": "full",
+   "notes": []
+  },
+  {
+   "id": "Art 8.8",
+   "title": "Obsolete and unsupported technology",
+   "summary": "Renew or retire obsolete and unsupported hardware and software",
+   "iso": [
+    {
+     "ref": "A.5.9",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.8",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.19",
+     "source": "community"
+    }
+   ],
+   "coverage": "partial",
+   "notes": [
+    "ISO has no explicit end-of-life control"
+   ]
+  },
+  {
+   "id": "Art 8.9",
+   "title": "Master System of Record in the UAE",
+   "summary": "Keep the Master System of Record within the UAE",
+   "iso": [
+    {
+     "ref": "A.5.31",
+     "source": "community"
+    }
+   ],
+   "coverage": "gap",
+   "notes": [
+    "Data localisation is regulator-specific"
+   ]
+  },
+  {
+   "id": "Art 8.10",
+   "title": "UAE ICT and cyber regulations",
+   "summary": "Comply with UAE ICT and cybersecurity regulations, for example the UAE IA Regulation",
+   "iso": [
+    {
+     "ref": "A.5.31",
+     "source": "community"
+    }
+   ],
+   "coverage": "partial",
+   "notes": [
+    "Points to UAE IA; see the UAE IA columns"
+   ]
+  }
+ ],
+ "mapping_basis": "Community mapping of the cyber provisions of Article 8. Summaries are paraphrased; read the rulebook text."
+}

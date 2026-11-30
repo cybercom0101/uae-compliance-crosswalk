@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UAE Compliance Crosswalk</title>
+<meta name="description" content="Control-level crosswalk of UAE IA v2.1, ADHICS v2, CBUAE C 1/2026 Article 8 and DFSA GEN 5.5 to ISO/IEC 27001:2022.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: an auditor's reference tool, dense and exact
+   IDEA a concordance index: look up one clause, see where it lives in every other rulebook
+   PICTURE the concordance panel: chosen control, its ISO anchors, then equivalents per framework
+   COLOUR white ground, ink #13262E, petrol #0B5563 band and marks, amber only for corrected references
+   TYPE Barlow Semi Condensed for titles and control IDs, IBM Plex Sans for text
+   LAYOUT petrol band with title and search; list left and concordance right; phone stacks list under the panel */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d181c);--ink:light-dark(#13262e,#e4eef0);--soft:light-dark(#4b6168,#9db3b9);--line:light-dark(#d5e0e2,#24363c);--tint:light-dark(#eef5f6,#132429);--petrol:light-dark(#0b5563,#5fb3c1);--band:light-dark(#0b5563,#0a3d47);--bandink:#ffffff;--amber:light-dark(#9a5d00,#f0b347);--amberbg:light-dark(#fff3dc,#3a2a0c);--gap:light-dark(#a3261f,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.cid{font-family:"Barlow Semi Condensed","Bahnschrift","Arial Narrow",sans-serif}
+h1{font-size:clamp(34px,5vw,50px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
+h2{font-size:30px;line-height:1.1;letter-spacing:-.01em;margin:0 0 8px}
+h3{font-size:21px;line-height:1.15;margin:0}
+a{color:var(--petrol)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.band{background:var(--band);color:var(--bandink);padding:32px 0 26px}
+.band p{margin:0;max-width:62ch;color:#d8ecef}
+.band a{color:#fff}
+.top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:end}
+.figs{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:flex-end}
+.figs div{white-space:nowrap}
+.figs b{display:block;font:700 34px/1 "Barlow Semi Condensed",sans-serif}
+.figs span{font-size:14px;color:#cfe6ea}
+.search{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#q{flex:1 1 320px;font:inherit;font-size:17px;padding:12px 14px;border-radius:6px;border:0;color:#13262e;background:#fff;min-height:48px}
+#q:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #f0b347;outline-offset:2px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:500 15px/1 "IBM Plex Sans",sans-serif;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid #7fb6c0;background:transparent;color:#fff;cursor:pointer}
+.chip[aria-pressed=true]{background:#fff;color:#0b5563;border-color:#fff}
+.tool{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:28px;padding:24px 0 8px}
+.list{border:1px solid var(--line);border-radius:8px;max-height:760px;overflow:auto;position:sticky;top:12px;align-self:start}
+.list .count{font-size:14px;color:var(--soft);padding:10px 14px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:1}
+.row{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:10px 14px;color:var(--ink);font:inherit;cursor:pointer;min-height:44px}
+.row:hover{background:var(--tint)}
+.row[aria-current=true]{background:var(--tint);box-shadow:inset 4px 0 0 var(--petrol)}
+.row .cid{font-size:17px;font-weight:700;white-space:nowrap}
+.row .fw{font-size:13px;color:var(--soft);grid-column:2;margin-top:-2px}
+.row .t{font-size:15px}
+.empty{padding:18px 14px;color:var(--soft)}
+.panel{min-height:400px}
+.head{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}
+.head .cid{font-size:clamp(38px,6vw,56px);font-weight:700;line-height:1;color:var(--petrol);white-space:nowrap}
+.head h2{flex:1 1 280px;margin:0}
+.meta{color:var(--soft);font-size:15px;margin:8px 0 0}
+.note{margin:10px 0 0;padding:10px 12px;border-radius:6px;background:var(--tint);font-size:15px}
+.note.fix{background:var(--amberbg)}
+.anchors{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.anc{display:flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:6px;padding:7px 10px;font-size:15px}
+.anc b{font-family:"Barlow Semi Condensed",sans-serif;font-size:18px;white-space:nowrap}
+.src{font-size:13px;padding:2px 7px;border-radius:10px;white-space:nowrap}
+.src.official{background:var(--petrol);color:var(--bg)}
+.src.corrected{background:var(--amberbg);color:var(--amber);border:1px solid var(--amber)}
+.src.community{border:1px solid var(--soft);color:var(--soft)}
+.cov{font-size:13px;padding:2px 8px;border-radius:10px;border:1px solid var(--line)}
+.cov.gap{color:var(--gap);border-color:var(--gap)}
+.cov.partial{color:var(--amber);border-color:var(--amber)}
+.eq{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:18px}
+.col{border-top:3px solid var(--petrol);padding-top:10px}
+.col h3{display:flex;justify-content:space-between;gap:8px}
+.col h3 small{font:400 14px "IBM Plex Sans",sans-serif;color:var(--soft)}
+.col ul{list-style:none;margin:8px 0 0;padding:0}
+.col li button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:8px 0;color:var(--ink);font:inherit;font-size:15px;cursor:pointer;min-height:44px}
+.col li button:hover .cid{text-decoration:underline}
+.col .cid{font-weight:700;font-size:17px;margin-right:6px;white-space:nowrap}
+.via{display:block;font-size:13px;color:var(--soft)}
+.none{color:var(--soft);font-size:15px;margin:8px 0}
+.extra{margin-top:16px;font-size:15px;color:var(--soft)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.btn{font:500 15px "IBM Plex Sans",sans-serif;min-height:44px;padding:0 16px;border-radius:6px;border:1px solid var(--petrol);background:var(--bg);color:var(--petrol);cursor:pointer}
+section{padding:36px 0;border-top:1px solid var(--line)}
+.lede{max-width:70ch;margin:0 0 18px}
+.gaps{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.g{display:block;border:1px solid var(--line);border-radius:8px;padding:12px 14px;background:var(--bg);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.g:hover{border-color:var(--petrol)}
+.g .cid{font-weight:700;font-size:18px;margin-right:6px}
+.g p{margin:6px 0 0;font-size:15px;color:var(--soft)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;background:var(--tint);position:sticky;top:0}
+td.ref{font-family:"Barlow Semi Condensed",sans-serif;font-weight:700;font-size:16px;white-space:nowrap}
+td a{white-space:nowrap}
+td.zero{color:var(--gap)}
+details{border:1px solid var(--line);border-radius:8px;padding:0 14px}
+summary{cursor:pointer;padding:12px 0;font-weight:600;min-height:44px}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.cols2 ul{padding-left:20px;margin:0}
+.cols2 li{margin-bottom:6px}
+footer{padding:22px 0 40px;color:var(--soft);font-size:15px;border-top:1px solid var(--line)}
+@media(max-width:860px){.top{grid-template-columns:minmax(0,1fr)}.figs{justify-content:flex-start}.tool{grid-template-columns:minmax(0,1fr)}.list{position:static;max-height:360px;order:2}.cols2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.band{padding-top:24px}}
+@media(prefers-reduced-motion:no-preference){.panel.flash{animation:fl .35s ease-out}@keyframes fl{from{opacity:.35;transform:translateY(4px)}to{opacity:1;transform:none}}}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <div class="top">
+   <div>
+    <h1>UAE compliance crosswalk</h1>
+    <p>Find one control and see where the same requirement sits in UAE IA v2.1, ADHICS v2, CBUAE C&nbsp;1/2026 Article&nbsp;8 and DFSA GEN&nbsp;5.5, all anchored to ISO/IEC&nbsp;27001:2022.</p>
+   </div>
+   <div class="figs" id="figs"></div>
+  </div>
+  <div class="search" role="search">
+   <label for="q" style="position:absolute;left:-9999px">Search controls</label>
+   <input id="q" type="search" placeholder="Control ID, topic or ISO ref, e.g. T3.3.2, patch, A.8.8" autocomplete="off">
+   <div class="chips" id="chips" aria-label="Filter by framework"></div>
+  </div>
+ </div>
+</header>
+
+<main class="wrap">
+ <div class="tool">
+  <div class="list" id="list" aria-label="Controls"></div>
+  <article class="panel" id="panel" aria-live="polite"></article>
+ </div>
+
+ <section id="beyond-iso">
+  <h2>Where UAE rules go beyond ISO 27001</h2>
+  <p class="lede">An ISO 27001 certificate does not cover these. Each needs its own evidence in a UAE audit.</p>
+  <div class="gaps" id="gaps"></div>
+  <p class="lede" id="nocover" style="margin-top:18px"></p>
+ </section>
+
+ <section id="matrix">
+  <h2>Coverage matrix</h2>
+  <p class="lede">Every ISO 27001:2022 clause and Annex A control, with the UAE controls that map to it. Select an ID to open it above.</p>
+  <details>
+   <summary>Show all 118 ISO rows</summary>
+   <div class="scroll"><table id="mx"></table></div>
+  </details>
+ </section>
+
+ <section id="method">
+  <h2>How the mapping was made</h2>
+  <div class="cols2">
+   <div>
+    <p class="lede">Each control points to ISO/IEC 27001:2022, so any two UAE frameworks meet through the ISO controls they share. Every link is labelled with where it came from.</p>
+    <ul>
+     <li><span class="src official">Official</span> UAE IA v2.1's own Annex D, read from the CSC's published PDF.</li>
+     <li><span class="src corrected">Corrected</span> Annex D entries whose number lost its trailing zero (for example 8.10 printed as 8.1). Each correction is explained on the control.</li>
+     <li><span class="src community">Community</span> Mapped by control intent for this project. ADHICS, CBUAE, DFSA and UAE IA controls that Annex D left blank.</li>
+    </ul>
+   </div>
+   <div>
+    <p class="lede">Read the official texts before relying on any mapping. CBUAE and DFSA summaries here are paraphrased, and only the cyber provisions are included. ISO titles are given for reference; the standard's text is not reproduced.</p>
+    <p class="lede" id="dl">Download the data: <a href="data/crosswalk.csv">crosswalk.csv</a>, <a href="data/matrix.csv">matrix.csv</a>, <a href="data/crosswalk.json">crosswalk.json</a>. Data under CC BY 4.0, code under MIT.</p>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">Built by <a href="https://www.linkedin.com/in/mohammed-fahad-cybercom">Mohammed Fahad</a>, offensive security consultant in Dubai. Not legal advice. Found a wrong mapping? <a href="https://github.com/cybercom0101/uae-compliance-crosswalk/issues">Open an issue</a>. Companion tool: <a href="https://github.com/cybercom0101/Invoke-WinHealthCheck">Invoke-WinHealthCheck</a>.</div>
+</footer>
+
+<script>
+{
+const D=/*__DATA__*/null;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const iso=Object.fromEntries(D.iso27001.map(r=>[r.ref,r]));
+const FW=D.frameworks;
+const fwBy=Object.fromEntries(FW.map(f=>[f.key,f]));
+const all=[];
+for(const f of FW)for(const c of f.controls)all.push({...c,fw:f.key,key:f.key+'-'+c.id.replace(/[^A-Za-z0-9]+/g,'-')});
+const byKey=Object.fromEntries(all.map(c=>[c.key,c]));
+const byRef={};
+for(const c of all)for(const m of c.iso)(byRef[m.ref]??=[]).push(c);
+const isoLabel=r=>r.startsWith('C.')?'Clause '+r.slice(2):r;
+let filt=new Set(FW.map(f=>f.key)),q='',sel=null;
+const $=id=>document.getElementById(id);
+
+$('figs').innerHTML=[[all.length,'controls'],[FW.length,'UAE frameworks'],[all.reduce((n,c)=>n+c.iso.length,0),'ISO links']].map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join('');
+$('chips').innerHTML=FW.map(f=>`<button class="chip" type="button" aria-pressed="true" data-fw="${f.key}">${esc(f.name)} <span style="opacity:.75">${f.controls.length}</span></button>`).join('');
+
+function match(c){
+ if(!filt.has(c.fw))return false;
+ if(!q)return true;
+ const hay=(c.id+' '+c.title+' '+(c.summary||'')+' '+(c.domain||'')+' '+c.iso.map(m=>m.ref+' '+isoLabel(m.ref)+' '+iso[m.ref].title).join(' ')).toLowerCase();
+ return q.split(/\s+/).every(w=>hay.includes(w));
+}
+function renderList(){
+ const rows=all.filter(match);
+ $('list').innerHTML=`<div class="count">${rows.length} of ${all.length} controls</div>`+(rows.length?rows.map(c=>`<button class="row" type="button" data-k="${c.key}" aria-current="${sel===c.key}"><span class="cid">${esc(c.id)}</span><span class="t">${esc(c.title)}</span><span class="fw">${esc(fwBy[c.fw].name)}</span></button>`).join(''):`<div class="empty">No control matches “${esc(q)}”. Try an ISO ref such as A.8.8, or a broader word.</div>`);
+}
+function equivalents(c){
+ const refs=c.iso.map(m=>m.ref);const out={};
+ for(const r of refs)for(const o of byRef[r]||[]){if(o.key===c.key||o.fw===c.fw)continue;const e=(out[o.fw]??={})[o.key]??={c:o,via:new Set()};e.via.add(r)}
+ return out;
+}
+function renderPanel(){
+ const c=byKey[sel];const p=$('panel');
+ if(!c){p.innerHTML='';return}
+ const f=fwBy[c.fw];
+ const meta=[f.full+' '+f.version,c.domain,c.applicability,c.criteria&&('ADHICS '+c.criteria+' level')].filter(Boolean).map(esc).join('. ');
+ const cov=c.coverage?` <span class="cov ${esc(c.coverage)}">${c.coverage==='gap'?'Not covered by ISO':c.coverage==='partial'?'Partly covered by ISO':'Covered by ISO'}</span>`:'';
+ const notes=(c.notes||[]).map(n=>`<p class="note${c.iso.some(m=>m.source==='corrected')&&/Annex D prints/.test(n)?' fix':''}">${esc(n)}</p>`).join('');
+ const eq=equivalents(c);
+ const cols=FW.filter(o=>o.key!==c.fw).map(o=>{
+  const items=Object.values(eq[o.key]||{}).sort((a,b)=>b.via.size-a.via.size||a.c.id.localeCompare(b.c.id,undefined,{numeric:true}));
+  return `<div class="col"><h3>${esc(o.name)}<small>${items.length}</small></h3>`+(items.length?`<ul>${items.map(e=>`<li><button type="button" data-k="${e.c.key}"><span class="cid">${esc(e.c.id)}</span>${esc(e.c.title)}<span class="via">via ${[...e.via].map(isoLabel).map(esc).join(', ')}</span></button></li>`).join('')}</ul>`:`<p class="none">No control shares these ISO anchors.</p>`)+`</div>`;
+ }).join('');
+ const extra=c.fw==='uaeia'?`<p class="extra">UAE IA Annex D also maps this to NIST SP 800-53 r5 ${esc((c.nist_800_53_r5||[]).join(', ')||'none')} and Dubai ISR v3 ${esc((c.dubai_isr_v3||[]).join(', ')||'none')}.</p>`:c.fw==='adhics'&&c.uae_iar_v1_refs?.length?`<p class="extra">ADHICS Appendix 2 cites UAE IA (v1 numbering) ${esc(c.uae_iar_v1_refs.join(', '))}. Version 2.1 renumbered these.</p>`:'';
+ p.innerHTML=`<div class="head"><span class="cid">${esc(c.id)}</span><h2>${esc(c.title)}</h2></div>
+ <p class="meta">${meta}${cov}</p>${c.summary?`<p class="note">${esc(c.summary)}</p>`:''}${notes}
+ <div class="anchors">${c.iso.map(m=>`<span class="anc"><b>${esc(isoLabel(m.ref))}</b>${esc(iso[m.ref].title)}<span class="src ${m.source}">${m.source[0].toUpperCase()+m.source.slice(1)}</span></span>`).join('')}</div>
+ <div class="eq">${cols}</div>${extra}
+ <div class="acts"><button class="btn" type="button" id="copy">Copy link to this control</button></div>`;
+ p.classList.remove('flash');void p.offsetWidth;p.classList.add('flash');
+}
+function open(k,scroll){
+ if(!byKey[k])return;sel=k;
+ if(location.hash.slice(1)!==k)history.replaceState(null,'','#'+k);
+ renderPanel();renderList();
+ if(scroll)$('panel').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+}
+function renderGaps(){
+ const items=all.filter(c=>c.coverage==='gap'||c.coverage==='partial').sort((a,b)=>(a.coverage==='gap'?0:1)-(b.coverage==='gap'?0:1));
+ $('gaps').innerHTML=items.map(c=>`<button class="g" type="button" data-k="${c.key}"><span class="cid">${esc(fwBy[c.fw].name)} ${esc(c.id)}</span><span class="cov ${c.coverage}">${c.coverage==='gap'?'Not in ISO':'Partly in ISO'}</span><p>${esc((c.notes||[])[0]||c.summary)}</p></button>`).join('');
+ const unmapped=D.iso27001.filter(r=>r.kind==='control'&&!byRef[r.ref]).map(r=>r.ref+' '+r.title);
+ $('nocover').textContent=unmapped.length?`The other direction: no UAE control in this crosswalk maps to ${unmapped.join(' or ')}. An ISO-certified entity still has to run these, but no UAE regulator here asks for them by name.`:'';
+}
+function renderMatrix(){
+ $('mx').innerHTML=`<thead><tr><th>ISO</th><th>Title</th>${FW.map(f=>`<th>${esc(f.name)}</th>`).join('')}</tr></thead><tbody>`+D.iso27001.map(r=>{
+  const cells=FW.map(f=>{const cs=(byRef[r.ref]||[]).filter(c=>c.fw===f.key);return `<td>${cs.map(c=>`<a href="#${c.key}" data-k="${c.key}">${esc(c.id)}</a>`).join(', ')}</td>`}).join('');
+  const zero=!byRef[r.ref]&&r.kind==='control';
+  return `<tr><td class="ref${zero?' zero':''}">${esc(isoLabel(r.ref))}</td><td>${esc(r.title)}</td>${cells}</tr>`}).join('')+'</tbody>';
+}
+document.addEventListener('click',e=>{
+ const k=e.target.closest('[data-k]');
+ if(k){e.preventDefault();open(k.dataset.k,!k.closest('#list'));return}
+ const ch=e.target.closest('.chip');
+ if(ch){const on=ch.getAttribute('aria-pressed')==='true';if(on&&filt.size===1)return;ch.setAttribute('aria-pressed',String(!on));on?filt.delete(ch.dataset.fw):filt.add(ch.dataset.fw);renderList();return}
+ if(e.target.id==='copy'){const b=e.target;navigator.clipboard?.writeText(location.href).then(()=>{b.textContent='Link copied'},()=>{b.textContent='Copy failed: '+location.hash}).finally(()=>setTimeout(()=>{b.textContent='Copy link to this control'},2200))}
+});
+$('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();renderList()});
+window.addEventListener('hashchange',()=>{const k=location.hash.slice(1);if(byKey[k]&&k!==sel)open(k,true)});
+const start=location.hash.slice(1);
+renderGaps();renderMatrix();
+open(byKey[start]?start:'uaeia-T3-3-2',false);
+}
+</script>
+</body>
+</html>

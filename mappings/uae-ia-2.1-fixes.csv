@@ -1,0 +1,24 @@
+control,kind,source_value,iso_refs,note
+T1.2.2,correction,5.1,A.5.10,"Annex D prints 5.1; the control is acceptable use, which is A.5.10 (trailing zero dropped)"
+T1.3.3,correction,5.1,A.5.10,"Annex D prints 5.1; handling of information assets is covered by A.5.10 (trailing zero dropped)"
+T1.3.6,correction,8.1,A.8.10,"Annex D prints 8.1; information deletion is A.8.10 (trailing zero dropped)"
+T1.4.1,correction,7.1,A.7.10,"Annex D prints 7.1; removable storage media is A.7.10 (trailing zero dropped)"
+T1.4.2,correction,7.1,A.7.10;A.7.14,"Annex D prints 7.1; re-use or disposal of storage media is A.7.10 (A.7.14 for equipment)"
+T4.1.1,correction,8.2,A.8.20,"Annex D prints 8.2; network controls is A.8.20 Networks security (trailing zero dropped)"
+T6.2.4,correction,5.2,A.5.20,"Annex D prints 5.2; third-party agreements is A.5.20 (trailing zero dropped)"
+T7.3.2,correction,8.3,A.8.30,"Annex D prints 8.3; outsourced development is A.8.30 (trailing zero dropped)"
+T9.1.1,correction,5.3,A.5.30,"Annex D prints 5.3; ICT readiness for business continuity is A.5.30 (trailing zero dropped)"
+T9.2.1,correction,5.3,A.5.30,"Annex D prints 5.3; testing continuity plans falls under A.5.30 (trailing zero dropped)"
+M4.2.1,supplement,None,A.5.1;A.6.3,Annex D gives no ISO reference; communicating policies is part of A.5.1 and A.6.3
+T1.1.1,supplement,None,A.5.1;A.5.9,Annex D gives no ISO reference; topic-specific asset policy under A.5.1
+T2.1.1,supplement,None,A.5.1;A.7.1,Annex D gives no ISO reference; topic-specific physical security policy under A.5.1
+T3.1.8,supplement,None,A.8.19,Annex D gives no ISO reference; control of operational software is A.8.19
+T3.2.1,supplement,None,A.8.15;A.8.16,Annex D gives no ISO reference
+T4.1.4,supplement,None,A.8.20,Annex D gives no ISO reference; wireless falls under A.8.20 Networks security
+T5.1.1,supplement,None,A.5.15,Annex D gives no ISO reference; access control policy is A.5.15
+T5.3.4,supplement,None,A.8.18,Annex D gives no ISO reference; privileged utility programs is A.8.18
+T6.1.1,supplement,None,A.5.19,Annex D gives no ISO reference; supplier security policy under A.5.19
+T7.1.1,supplement,None,A.8.25,Annex D gives no ISO reference; development policy under A.8.25
+T8.1.1,supplement,None,A.5.24,Annex D gives no ISO reference; incident management policy under A.5.24
+T5.2.2,supplement,5.18,A.5.3,"Sub-control 2 requires segregation of duties, which Annex D does not list; added A.5.3"
+T2.2.3,supplement,7.3,A.7.4,"Sub-control 4 requires surveillance monitoring of secure areas, which Annex D does not list; added A.7.4"

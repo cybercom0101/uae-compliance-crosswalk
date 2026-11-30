@@ -1,0 +1,2343 @@
+{
+ "key": "adhics",
+ "name": "ADHICS",
+ "full": "Abu Dhabi Healthcare Information and Cyber Security Standard",
+ "version": "v2",
+ "publisher": "Department of Health Abu Dhabi",
+ "controls": [
+  {
+   "id": "HR 1.1",
+   "title": "Human Resources Security Policy",
+   "domain": "Human Resources Security",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.1",
+     "source": "community"
+    },
+    {
+     "ref": "A.6.1",
+     "source": "community"
+    },
+    {
+     "ref": "A.6.2",
+     "source": "community"
+    },
+    {
+     "ref": "A.6.5",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "M3.1.1",
+    "M4.1.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "HR 2.1",
+   "title": "Background Verification",
+   "domain": "Human Resources Security",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.6.1",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "M4.2.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "HR 2.2",
+   "title": "Terms and Conditions of Employment",
+   "domain": "Human Resources Security",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.6.2",
+     "source": "community"
+    },
+    {
+     "ref": "A.6.6",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "M4.2.2"
+   ],
+   "notes": []
+  },
+  {
+   "id": "HR 3.1",
+   "title": "Compliance to Organizational Policies and Procedures",
+   "domain": "Human Resources Security",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.4",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.36",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.3",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "M4.3.1",
+    "M3.2.1",
+    "M3.3.3",
+    "M3.3.4"
+   ],
+   "notes": [
+    "Requires considering segregation of duties"
+   ]
+  },
+  {
+   "id": "HR 3.2",
+   "title": "Awareness Program",
+   "domain": "Human Resources Security",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.6.3",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "M3.3.5",
+    "M3.2.1",
+    "M3.3.3",
+    "M3.3.4"
+   ],
+   "notes": []
+  },
+  {
+   "id": "HR 3.3",
+   "title": "Awareness and Training",
+   "domain": "Human Resources Security",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.6.3",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "M3.3.5"
+   ],
+   "notes": []
+  },
+  {
+   "id": "HR 3.4",
+   "title": "Role based training",
+   "domain": "Human Resources Security",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.6.3",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [],
+   "notes": []
+  },
+  {
+   "id": "HR 3.5",
+   "title": "Disciplinary Process",
+   "domain": "Human Resources Security",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.6.4",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "M4.3.2"
+   ],
+   "notes": []
+  },
+  {
+   "id": "HR 4.1",
+   "title": "Termination Responsibility",
+   "domain": "Human Resources Security",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.6.5",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "M4.4.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "HR 4.2",
+   "title": "Return of Assets",
+   "domain": "Human Resources Security",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.11",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "M4.4.2"
+   ],
+   "notes": []
+  },
+  {
+   "id": "HR 4.3",
+   "title": "Removal of Access Rights",
+   "domain": "Human Resources Security",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.18",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "M4.4.3"
+   ],
+   "notes": []
+  },
+  {
+   "id": "HR 4.4",
+   "title": "Internal Transfers and Change of Role",
+   "domain": "Human Resources Security",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.18",
+     "source": "community"
+    },
+    {
+     "ref": "A.6.5",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "M4.4.3"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AM 1.1",
+   "title": "Asset Management Policy",
+   "domain": "Asset Management",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.1",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.9",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T1.1.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AM 1.2",
+   "title": "Allocation of Medical Assets",
+   "domain": "Asset Management",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.9",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.10",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [],
+   "notes": [
+    "Medical asset allocation has no direct ISO equivalent"
+   ]
+  },
+  {
+   "id": "AM 2.1",
+   "title": "Asset Inventory",
+   "domain": "Asset Management",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.9",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T1.2.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AM 2.2",
+   "title": "Asset Relationship",
+   "domain": "Asset Management",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.5.9",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T1.2.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AM 2.3",
+   "title": "Asset Ownership",
+   "domain": "Asset Management",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.9",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T1.2.2"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AM 2.4",
+   "title": "Acceptable Use of Assets",
+   "domain": "Asset Management",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.10",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T1.2.3"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AM 2.5",
+   "title": "Acceptable Bring Your Own Device Arrangements",
+   "domain": "Asset Management",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.8.1",
+     "source": "community"
+    },
+    {
+     "ref": "A.6.7",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T1.2.4"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AM 3.1",
+   "title": "Information Classification",
+   "domain": "Asset Management",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.12",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.13",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T1.3.1",
+    "T1.3.2"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AM 3.2",
+   "title": "Interpretation of External Entities Classification Scheme",
+   "domain": "Asset Management",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.5.12",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T1.3.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AM 3.3",
+   "title": "Asset Tagging",
+   "domain": "Asset Management",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.5.9",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.13",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [],
+   "notes": []
+  },
+  {
+   "id": "AM 4.1",
+   "title": "Handling Procedures",
+   "domain": "Asset Management",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.10",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T1.3.3"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AM 4.2",
+   "title": "Management of Removable Media",
+   "domain": "Asset Management",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.7.10",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T1.4.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AM 4.3",
+   "title": "Access Allocation for Medical Devices",
+   "domain": "Asset Management",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.15",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.18",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [],
+   "notes": [
+    "Medical device specific"
+   ]
+  },
+  {
+   "id": "AM 4.4",
+   "title": "Security of Information within Medical Devices",
+   "domain": "Asset Management",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.8.1",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.9",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [],
+   "notes": [
+    "Medical device specific"
+   ]
+  },
+  {
+   "id": "AM 4.5",
+   "title": "Communication Facility for Medical Devices",
+   "domain": "Asset Management",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.8.20",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.22",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [],
+   "notes": [
+    "Medical device specific"
+   ]
+  },
+  {
+   "id": "AM 4.6",
+   "title": "Removable Media Security",
+   "domain": "Asset Management",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.7.10",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.24",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T1.4.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AM 4.7",
+   "title": "Removal and Movement of Information Assets",
+   "domain": "Asset Management",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.7.9",
+     "source": "community"
+    },
+    {
+     "ref": "A.7.10",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T2.3.7"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AM 5.1",
+   "title": "Information Asset Secure Disposal",
+   "domain": "Asset Management",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.7.14",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.10",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T2.3.6"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AM 5.2",
+   "title": "Records on Disposal",
+   "domain": "Asset Management",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.7.14",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T2.3.6"
+   ],
+   "notes": []
+  },
+  {
+   "id": "PE 1.1",
+   "title": "Physical and Environmental Security Policy",
+   "domain": "Physical and Environmental Security",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.1",
+     "source": "community"
+    },
+    {
+     "ref": "A.7.1",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T2.1.1",
+    "T2.3.5"
+   ],
+   "notes": []
+  },
+  {
+   "id": "PE 2.1",
+   "title": "Physical Security Perimeter",
+   "domain": "Physical and Environmental Security",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.7.1",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T2.2.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "PE 2.2",
+   "title": "Private Areas",
+   "domain": "Physical and Environmental Security",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.7.3",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [],
+   "notes": []
+  },
+  {
+   "id": "PE 2.3",
+   "title": "Secure Areas Control Measures",
+   "domain": "Physical and Environmental Security",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.7.2",
+     "source": "community"
+    },
+    {
+     "ref": "A.7.6",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T2.2.2",
+    "T2.2.5"
+   ],
+   "notes": []
+  },
+  {
+   "id": "PE 2.4",
+   "title": "Ownership of Secure Areas",
+   "domain": "Physical and Environmental Security",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.7.6",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [],
+   "notes": []
+  },
+  {
+   "id": "PE 2.5",
+   "title": "Protection against External & Environmental Threats",
+   "domain": "Physical and Environmental Security",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.7.5",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T2.2.4"
+   ],
+   "notes": []
+  },
+  {
+   "id": "PE 2.6",
+   "title": "Deliver and Loading Areas",
+   "domain": "Physical and Environmental Security",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.7.2",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T2.2.6"
+   ],
+   "notes": []
+  },
+  {
+   "id": "PE 3.1",
+   "title": "Equipment Siting and Protection",
+   "domain": "Physical and Environmental Security",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.7.8",
+     "source": "community"
+    },
+    {
+     "ref": "A.7.11",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T2.3.1",
+    "T2.3.8"
+   ],
+   "notes": []
+  },
+  {
+   "id": "PE 3.2",
+   "title": "Standard Operating Procedure for Equipment",
+   "domain": "Physical and Environmental Security",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.7.13",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.37",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [],
+   "notes": []
+  },
+  {
+   "id": "PE 3.3",
+   "title": "Cabling Security",
+   "domain": "Physical and Environmental Security",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.7.12",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T2.3.3"
+   ],
+   "notes": []
+  },
+  {
+   "id": "PE 3.4",
+   "title": "Security of Equipment Off Site",
+   "domain": "Physical and Environmental Security",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.7.9",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T2.3.5",
+    "T2.3.7"
+   ],
+   "notes": []
+  },
+  {
+   "id": "PE 3.5",
+   "title": "Clear Desk & Clear Screen Policy",
+   "domain": "Physical and Environmental Security",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.7.7",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T2.3.9"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AC 1.1",
+   "title": "Access Control Policy",
+   "domain": "Access Control",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.15",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T5.1.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AC 2.1",
+   "title": "User Registration and De-Registration",
+   "domain": "Access Control",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.16",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T5.2.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AC 2.2",
+   "title": "Privilege Management",
+   "domain": "Access Control",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.8.2",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.18",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T5.2.2"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AC 2.3",
+   "title": "Use and Management of Security Credential",
+   "domain": "Access Control",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.17",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T5.2.3",
+    "T5.3.1",
+    "T5.5.3"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AC 3.1",
+   "title": "Access Control for Portable and Medical Devices",
+   "domain": "Access Control",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.8.1",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T5.7.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AC 3.2",
+   "title": "Access Control for Assets and Equipment in Teleworking Sites",
+   "domain": "Access Control",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.6.7",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T5.7.2"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AC 3.3",
+   "title": "Telehealth Security",
+   "domain": "Access Control",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.14",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.26",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [],
+   "notes": [
+    "Telehealth specific"
+   ]
+  },
+  {
+   "id": "AC 4.1",
+   "title": "Review of User Access Rights",
+   "domain": "Access Control",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.18",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T5.2.4"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AC 5.1",
+   "title": "Access to Network and Network Services",
+   "domain": "Access Control",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.8.20",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.21",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T5.4.1",
+    "T5.4.2",
+    "T5.4.5"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AC 5.2",
+   "title": "Equipment Identification in Network",
+   "domain": "Access Control",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.8.20",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T5.4.3"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AC 5.3",
+   "title": "Remote Diagnostic and Configuration Protection",
+   "domain": "Access Control",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.8.20",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T5.4.4"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AC 5.4",
+   "title": "Network Routing Control",
+   "domain": "Access Control",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.8.20",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.22",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T5.4.6"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AC 5.5",
+   "title": "Wireless Access",
+   "domain": "Access Control",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.8.20",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T5.4.7"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AC 6.1",
+   "title": "Secure Log-On Procedures",
+   "domain": "Access Control",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.8.5",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T5.5.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AC 6.2",
+   "title": "User Identification and Authentication",
+   "domain": "Access Control",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.16",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.5",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T5.5.2"
+   ],
+   "notes": []
+  },
+  {
+   "id": "AC 6.3",
+   "title": "Use of System Utilities",
+   "domain": "Access Control",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.8.18",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T5.5.4"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 1.1",
+   "title": "Communication and Operation Management Policy",
+   "domain": "Communications and Operations",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.1",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.37",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.3",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T4.1.1"
+   ],
+   "notes": [
+    "Policy covers segregation of duties"
+   ]
+  },
+  {
+   "id": "CO 2.1",
+   "title": "Baseline Configuration",
+   "domain": "Communications and Operations",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.8.9",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T3.2.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 2.2",
+   "title": "Documented Operating Procedure",
+   "domain": "Communications and Operations",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.5.37",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T3.2.2",
+    "T3.2.3",
+    "T7.6.3"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 2.3",
+   "title": "Change Management",
+   "domain": "Communications and Operations",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.8.32",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T7.6.2"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 2.4",
+   "title": "Separation of Test Development and Operational Environment",
+   "domain": "Communications and Operations",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.8.31",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T3.2.5"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 3.1",
+   "title": "Capacity Management",
+   "domain": "Communications and Operations",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.8.6",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T3.3.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 3.2",
+   "title": "System Acceptance and Testing",
+   "domain": "Communications and Operations",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.8.29",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T3.3.2"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 4.1",
+   "title": "Controls Against Malware",
+   "domain": "Communications and Operations",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.8.7",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T3.4.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 4.2",
+   "title": "Gateway Level Protection for Malware",
+   "domain": "Communications and Operations",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.8.7",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.23",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T3.4.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 5.1",
+   "title": "Backup Management",
+   "domain": "Communications and Operations",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.8.13",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T3.5.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 5.2",
+   "title": "Archival Requirements",
+   "domain": "Communications and Operations",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.5.33",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.13",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T3.5.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 6.1",
+   "title": "Logging and Monitoring Procedures",
+   "domain": "Communications and Operations",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.8.15",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.16",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T3.6.1",
+    "T3.6.2"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 6.2",
+   "title": "Preservation of Log Information",
+   "domain": "Communications and Operations",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.8.15",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T3.6.4"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 6.3",
+   "title": "Clock Synchronization",
+   "domain": "Communications and Operations",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.8.17",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T3.6.7"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 6.4",
+   "title": "Information Leakage",
+   "domain": "Communications and Operations",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.8.12",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T7.6.4"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 7.1",
+   "title": "Technical Vulnerability Assessment and Penetration Testing",
+   "domain": "Communications and Operations",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.8.8",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T7.7.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 7.2",
+   "title": "Security of Assessment Data",
+   "domain": "Communications and Operations",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.8.34",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T7.7.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 8.1",
+   "title": "Patch Management Procedure",
+   "domain": "Communications and Operations",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.8.8",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.19",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [],
+   "notes": []
+  },
+  {
+   "id": "CO 8.2",
+   "title": "Tracking of Patches",
+   "domain": "Communications and Operations",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.8.8",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [],
+   "notes": []
+  },
+  {
+   "id": "CO 9.1",
+   "title": "Information Exchange Procedures",
+   "domain": "Communications and Operations",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.5.14",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T4.2.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 9.2",
+   "title": "Secure Practices for Information Exchange",
+   "domain": "Communications and Operations",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.14",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T4.2.2"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 9.3",
+   "title": "Information Exchange Agreements",
+   "domain": "Communications and Operations",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.14",
+     "source": "community"
+    },
+    {
+     "ref": "A.6.6",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T4.2.2"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 9.4",
+   "title": "Physical Media in Transit",
+   "domain": "Communications and Operations",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.14",
+     "source": "community"
+    },
+    {
+     "ref": "A.7.10",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T4.2.3"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 9.5",
+   "title": "Restrict usage of Public Domain Email",
+   "domain": "Communications and Operations",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.10",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.14",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [],
+   "notes": []
+  },
+  {
+   "id": "CO 9.6",
+   "title": "Electronic Messaging Protection",
+   "domain": "Communications and Operations",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.5.14",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T4.2.4"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 9.7",
+   "title": "Secure Transfer across Business Information System",
+   "domain": "Communications and Operations",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.5.14",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.24",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T4.2.5"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 10.1",
+   "title": "Security of Electronic Commerce Services",
+   "domain": "Communications and Operations",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.8.26",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T4.3.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 10.2",
+   "title": "Online Transaction",
+   "domain": "Communications and Operations",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.8.26",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T4.3.2"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 10.3",
+   "title": "Publicly Available Information",
+   "domain": "Communications and Operations",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.8.26",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T4.3.3"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 11.1",
+   "title": "Connectivity to Information Sharing Platforms",
+   "domain": "Communications and Operations",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.5.14",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.21",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T4.4.1",
+    "T4.4.2"
+   ],
+   "notes": [
+    "Health information exchange connectivity"
+   ]
+  },
+  {
+   "id": "CO 12.1",
+   "title": "Network Controls",
+   "domain": "Communications and Operations",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.8.20",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T4.5.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 12.2",
+   "title": "Segregation in Networks",
+   "domain": "Communications and Operations",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.8.22",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T4.5.3"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CO 12.3",
+   "title": "Security of Wireless Networks",
+   "domain": "Communications and Operations",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.8.20",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T4.5.4"
+   ],
+   "notes": []
+  },
+  {
+   "id": "DP 1.1",
+   "title": "Data Privacy Policy",
+   "domain": "Data Privacy and Protection",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.1",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.34",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [],
+   "notes": []
+  },
+  {
+   "id": "DP 1.2",
+   "title": "Consent Collection",
+   "domain": "Data Privacy and Protection",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.34",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [],
+   "notes": []
+  },
+  {
+   "id": "DP 1.3",
+   "title": "Lawful Fair and Transparent Processing Procedures",
+   "domain": "Data Privacy and Protection",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.5.31",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.34",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [],
+   "notes": []
+  },
+  {
+   "id": "DP 1.4",
+   "title": "Technical and organizational measures",
+   "domain": "Data Privacy and Protection",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.34",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.11",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "M5.2.4"
+   ],
+   "notes": []
+  },
+  {
+   "id": "DP 1.5",
+   "title": "Data Processing Inventory and Data Privacy Impact Assessment (DPIA)",
+   "domain": "Data Privacy and Protection",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.5.34",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [],
+   "notes": []
+  },
+  {
+   "id": "DP 1.6",
+   "title": "Data Processors security",
+   "domain": "Data Privacy and Protection",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.19",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.20",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.34",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [],
+   "notes": []
+  },
+  {
+   "id": "DP 1.7",
+   "title": "Data Breach Management",
+   "domain": "Data Privacy and Protection",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.24",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.26",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.34",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [],
+   "notes": []
+  },
+  {
+   "id": "DP 2.1",
+   "title": "Requirement for Appointing Data Protection Officer",
+   "domain": "Data Privacy and Protection",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.5.2",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.34",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [],
+   "notes": []
+  },
+  {
+   "id": "DP 3.1",
+   "title": "Protection of data subject rights",
+   "domain": "Data Privacy and Protection",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.5.34",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [],
+   "notes": []
+  },
+  {
+   "id": "CS 1.1",
+   "title": "Cloud Security Policy",
+   "domain": "Cloud Security",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.23",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T6.3.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "CS 1.2",
+   "title": "Cloud Security Controls",
+   "domain": "Cloud Security",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.5.23",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T6.3.2"
+   ],
+   "notes": []
+  },
+  {
+   "id": "TP 1.1",
+   "title": "Third Party Security Policy",
+   "domain": "Third Party Security",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.19",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T6.1.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "TP 2.1",
+   "title": "Third-Party Delivery Agreements",
+   "domain": "Third Party Security",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.20",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T6.2.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "TP 2.2",
+   "title": "Monitoring and Review of Third-Party Services",
+   "domain": "Third Party Security",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.5.22",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T6.2.2"
+   ],
+   "notes": []
+  },
+  {
+   "id": "TP 2.3",
+   "title": "Managing Changes to Third Party Services",
+   "domain": "Third Party Security",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.5.22",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T6.2.3"
+   ],
+   "notes": []
+  },
+  {
+   "id": "SA 1.1",
+   "title": "Information Systems Acquisition Development and Maintenance Policy",
+   "domain": "Information Systems Acquisition, Development and Maintenance",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.8",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.25",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T7.1.1",
+    "T7.4.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "SA 2.1",
+   "title": "Security Requirements Analysis and Specification",
+   "domain": "Information Systems Acquisition, Development and Maintenance",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.8.26",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T7.2.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "SA 2.2",
+   "title": "Developer Training",
+   "domain": "Information Systems Acquisition, Development and Maintenance",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.6.3",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.28",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T7.2.2",
+    "T7.3.1",
+    "T7.3.2",
+    "T7.3.3"
+   ],
+   "notes": []
+  },
+  {
+   "id": "SA 2.3",
+   "title": "Correct Processing in Applications",
+   "domain": "Information Systems Acquisition, Development and Maintenance",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.8.26",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.28",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T7.3.4"
+   ],
+   "notes": []
+  },
+  {
+   "id": "SA 2.4",
+   "title": "Off-line Processing Capabilities",
+   "domain": "Information Systems Acquisition, Development and Maintenance",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.5.30",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.14",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T7.3.2"
+   ],
+   "notes": [
+    "Offline capability for clinical systems"
+   ]
+  },
+  {
+   "id": "SA 3.1",
+   "title": "Cryptography and Key Management",
+   "domain": "Information Systems Acquisition, Development and Maintenance",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.8.24",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T7.4.1",
+    "T7.4.2"
+   ],
+   "notes": []
+  },
+  {
+   "id": "SA 4.1",
+   "title": "Control of Operational Software",
+   "domain": "Information Systems Acquisition, Development and Maintenance",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.8.19",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T7.5.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "SA 4.2",
+   "title": "Protection of System Test Data and Source Code",
+   "domain": "Information Systems Acquisition, Development and Maintenance",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.8.4",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.33",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T7.5.3"
+   ],
+   "notes": []
+  },
+  {
+   "id": "SA 5.1",
+   "title": "Outsourced Software Development",
+   "domain": "Information Systems Acquisition, Development and Maintenance",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.8.30",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T7.6.5"
+   ],
+   "notes": []
+  },
+  {
+   "id": "SA 6.1",
+   "title": "Secure Acquisition",
+   "domain": "Information Systems Acquisition, Development and Maintenance",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.20",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.21",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T7.8.1",
+    "T7.8.2",
+    "T7.8.3"
+   ],
+   "notes": []
+  },
+  {
+   "id": "SA 6.2",
+   "title": "Supply Chain Protection Strategy",
+   "domain": "Information Systems Acquisition, Development and Maintenance",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.5.21",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T7.8.4",
+    "T7.8.5"
+   ],
+   "notes": []
+  },
+  {
+   "id": "SA 6.3",
+   "title": "Process to Address Weakness or deficiency",
+   "domain": "Information Systems Acquisition, Development and Maintenance",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.5.21",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.8",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T7.8.6"
+   ],
+   "notes": []
+  },
+  {
+   "id": "SA 6.4",
+   "title": "Supply of Critical Information System Component",
+   "domain": "Information Systems Acquisition, Development and Maintenance",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.5.21",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T7.8.7"
+   ],
+   "notes": []
+  },
+  {
+   "id": "IM 1.1",
+   "title": "Information Security Incident Management Policy",
+   "domain": "Information Security Incident Management",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.24",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T8.1.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "IM 2.1",
+   "title": "Incident Response Procedure",
+   "domain": "Information Security Incident Management",
+   "criteria": "Basic",
+   "iso": [
+    {
+     "ref": "A.5.24",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.26",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T8.2.1",
+    "T8.3.3"
+   ],
+   "notes": []
+  },
+  {
+   "id": "IM 2.2",
+   "title": "Computer Security Incident Response Team",
+   "domain": "Information Security Incident Management",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.5.24",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T8.2.2"
+   ],
+   "notes": []
+  },
+  {
+   "id": "IM 2.3",
+   "title": "Incident Classification",
+   "domain": "Information Security Incident Management",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.5.25",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T8.2.3"
+   ],
+   "notes": []
+  },
+  {
+   "id": "IM 2.4",
+   "title": "Incident Response Testing",
+   "domain": "Information Security Incident Management",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.5.24",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T8.2.5"
+   ],
+   "notes": [
+    "ISO has no dedicated incident response testing control"
+   ]
+  },
+  {
+   "id": "IM 2.5",
+   "title": "Incident Records",
+   "domain": "Information Security Incident Management",
+   "criteria": "Transitional",
+   "iso": [
+    {
+     "ref": "A.5.27",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.28",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T8.2.7"
+   ],
+   "notes": []
+  },
+  {
+   "id": "IM 3.1",
+   "title": "Situational Awareness",
+   "domain": "Information Security Incident Management",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.5.6",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.7",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T8.3.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "SC 1.1",
+   "title": "Information Systems Continuity Management Policy",
+   "domain": "Information Systems Continuity",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.5.29",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.30",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T9.1.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "SC 2.1",
+   "title": "Business Impact Analysis",
+   "domain": "Information Systems Continuity",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.5.30",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [],
+   "notes": []
+  },
+  {
+   "id": "SC 2.2",
+   "title": "Developing Information Systems Continuity Plans",
+   "domain": "Information Systems Continuity",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.5.29",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.30",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T9.2.1"
+   ],
+   "notes": []
+  },
+  {
+   "id": "SC 2.3",
+   "title": "Testing Maintaining and Reassessing Plans",
+   "domain": "Information Systems Continuity",
+   "criteria": "Advanced",
+   "iso": [
+    {
+     "ref": "A.5.30",
+     "source": "community"
+    }
+   ],
+   "uae_iar_v1_refs": [
+    "T9.3.1"
+   ],
+   "notes": []
+  }
+ ],
+ "mapping_basis": "Community mapping by control intent. ADHICS's own Appendix 2 references UAE IA v1 numbering, kept as uae_iar_v1_refs."
+}

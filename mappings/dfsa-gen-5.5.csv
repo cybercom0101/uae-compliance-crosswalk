@@ -1,0 +1,19 @@
+control,title,summary,iso_refs,coverage,note
+GEN 5.5.2,Cyber Risk Management Framework,"Establish and maintain a written Cyber Risk Management Framework, integrated with the firm's overall risk management",C.4.4;C.6.1.1;A.5.1,full,
+GEN 5.5.3,Third-party ICT services,"Manage Third-Party Cyber Risk: contracts require compliance, incident notification, cooperation and verification; supervise providers; the firm stays fully responsible",A.5.19;A.5.20;A.5.21;A.5.22,full,Guidance says self-verification by the provider is not enough
+GEN 5.5.4,Governance,"Governing Body and senior management are ultimately responsible for the framework and for managing Cyber Risk",C.5.1;C.5.3;C.9.3;A.5.2;A.5.4,full,
+GEN 5.5.5,Identification and assessment of Cyber Risk,Maintain an inventory of ICT assets and identify and assess Cyber Risk,C.6.1.2;C.8.2;A.5.9,full,
+GEN 5.5.6,Malware protection,Up-to-date anti-malware with regular definition updates,A.8.7,full,
+GEN 5.5.7,Network security,Network perimeter security controls and network security monitoring,A.8.20;A.8.16,full,
+GEN 5.5.8,Access rights,"Access rights management on least privilege, prompt revocation, control of privileged access",A.5.15;A.5.18;A.8.2,full,
+GEN 5.5.9,Authentication and encryption in use,"Strong passwords; MFA for internet-accessible systems and privileged access; encryption between users and systems",A.5.17;A.8.5;A.8.24,partial,MFA scope is explicit in GEN 5.5.9 and only implied in ISO
+GEN 5.5.10,Change management,Change management for ICT systems,A.8.32,full,
+GEN 5.5.11,Patch management,"Timely software updates and patching, critical patches prioritised",A.8.8;A.8.19,full,
+GEN 5.5.12,Encryption,Encryption commensurate with the sensitivity of data,A.8.24,full,
+GEN 5.5.13,Physical access,Physical access controls for data centres,A.7.1;A.7.2,full,
+GEN 5.5.14,Training and awareness,Cyber security training and awareness,A.6.3,full,
+GEN 5.5.15,Resilience testing,"Test resilience of systems, internet-facing systems at least annually",A.8.8;A.8.29,partial,Annual minimum for internet-facing testing is regulator-specific
+GEN 5.5.16,Monitoring and detection,Continuous monitoring to detect Cyber Incidents with escalation,A.8.15;A.8.16;A.6.8,full,
+GEN 5.5.17,Cyber Incident Response Plan,"Written, regularly tested plan; reviewed at least annually and after a major incident",A.5.24;A.5.26,partial,Annual review and post-incident review cadence is regulator-specific
+GEN 5.5.18,Response and recovery,"Investigate potential or actual incidents, contain, respond and recover",A.5.25;A.5.26;A.5.27;A.5.28,full,
+GEN 5.5.19,Notification,Notify the DFSA of a material Cyber Incident within 72 hours via the DFSA portal,A.5.5;A.5.26,gap,72-hour regulator notification has no ISO equivalent; A.5.5 only covers contact with authorities

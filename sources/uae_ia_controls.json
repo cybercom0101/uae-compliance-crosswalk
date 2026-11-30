@@ -1,0 +1,806 @@
+[
+ {
+  "id": "M1.1.1",
+  "title": "Understanding the Entity and its Context",
+  "applicability": "Always applicable",
+  "line": 415
+ },
+ {
+  "id": "M1.1.2",
+  "title": "Leadership and Management Commitment",
+  "applicability": "Always applicable",
+  "line": 451
+ },
+ {
+  "id": "M1.1.3",
+  "title": "Roles and Responsibilities for Information Security",
+  "applicability": "Always applicable",
+  "line": 492
+ },
+ {
+  "id": "M1.2.1",
+  "title": "Information Security Policy",
+  "applicability": "Always applicable",
+  "line": 573
+ },
+ {
+  "id": "M1.2.2",
+  "title": "Information Security Objectives",
+  "applicability": "Always applicable",
+  "line": 625
+ },
+ {
+  "id": "M1.2.3",
+  "title": "Supporting Policies for Information Security",
+  "applicability": "Always applicable",
+  "line": 676
+ },
+ {
+  "id": "M1.3.1",
+  "title": "Resources",
+  "applicability": "Always applicable",
+  "line": 751
+ },
+ {
+  "id": "M1.3.2",
+  "title": "Internal and External Communication",
+  "applicability": "Always applicable",
+  "line": 792
+ },
+ {
+  "id": "M1.3.3",
+  "title": "Documentation",
+  "applicability": "Always applicable",
+  "line": 854
+ },
+ {
+  "id": "M1.3.4",
+  "title": "Information security in project management",
+  "applicability": "Based on risk",
+  "line": 901
+ },
+ {
+  "id": "M1.3.5",
+  "title": "Contact with Special Interest Groups",
+  "applicability": "Based on risk",
+  "line": 953
+ },
+ {
+  "id": "M2.1.1",
+  "title": "Information Security Risk Management Policy",
+  "applicability": "Always applicable",
+  "line": 1002
+ },
+ {
+  "id": "M2.2.1",
+  "title": "Information Security Risk Identification",
+  "applicability": "Always applicable",
+  "line": 1072
+ },
+ {
+  "id": "M2.2.2",
+  "title": "Information Security Risk Analysis",
+  "applicability": "Always applicable",
+  "line": 1172
+ },
+ {
+  "id": "M2.2.3",
+  "title": "Information Security Risk Evaluation",
+  "applicability": "Always applicable",
+  "line": 1227
+ },
+ {
+  "id": "M2.3.1",
+  "title": "Information Security Risk Treatment Options",
+  "applicability": "Always applicable",
+  "line": 1276
+ },
+ {
+  "id": "M2.3.2",
+  "title": "Identification of Controls",
+  "applicability": "Always applicable",
+  "line": 1320
+ },
+ {
+  "id": "M2.3.3",
+  "title": "Risk Treatment Plan",
+  "applicability": "Always applicable",
+  "line": 1355
+ },
+ {
+  "id": "M2.3.4",
+  "title": "Statement of Applicability",
+  "applicability": "Always applicable",
+  "line": 1395
+ },
+ {
+  "id": "M2.4.1",
+  "title": "Information Security Risk Assessment Review and Update",
+  "applicability": "Always applicable",
+  "line": 1442
+ },
+ {
+  "id": "M2.4.2",
+  "title": "Risk Communication and Consultation",
+  "applicability": "Always applicable",
+  "line": 1526
+ },
+ {
+  "id": "M3.1.1",
+  "title": "Awareness and Training Policy",
+  "applicability": "Based on risk",
+  "line": 1590
+ },
+ {
+  "id": "M3.2.1",
+  "title": "Awareness and Training Program",
+  "applicability": "Always applicable",
+  "line": 1631
+ },
+ {
+  "id": "M3.3.1",
+  "title": "Training Needs",
+  "applicability": "Based on risk",
+  "line": 1694
+ },
+ {
+  "id": "M3.3.2",
+  "title": "Implementation Plan",
+  "applicability": "Always applicable",
+  "line": 1718
+ },
+ {
+  "id": "M3.3.3",
+  "title": "Training Execution",
+  "applicability": "Always applicable",
+  "line": 1742
+ },
+ {
+  "id": "M3.3.4",
+  "title": "Training Results",
+  "applicability": "Based on risk",
+  "line": 1766
+ },
+ {
+  "id": "M3.3.5",
+  "title": "Records Documentation",
+  "applicability": "Based on risk",
+  "line": 1793
+ },
+ {
+  "id": "M3.4.1",
+  "title": "Awareness Campaign",
+  "applicability": "Based on risk",
+  "line": 1826
+ },
+ {
+  "id": "M4.1.1",
+  "title": "Screening",
+  "applicability": "Always applicable",
+  "line": 1893
+ },
+ {
+  "id": "M4.1.2",
+  "title": "Terms and Conditions of Employment",
+  "applicability": "Always applicable",
+  "line": 1937
+ },
+ {
+  "id": "M4.2.1",
+  "title": "Notification and Communication of Security Policies",
+  "applicability": "Always applicable",
+  "line": 1997
+ },
+ {
+  "id": "M4.2.2",
+  "title": "Disciplinary Process",
+  "applicability": "Based on risk",
+  "line": 2020
+ },
+ {
+  "id": "M4.3.1",
+  "title": "Responsibilities after termination or change of employment",
+  "applicability": "Based on risk",
+  "line": 2067
+ },
+ {
+  "id": "M4.3.2",
+  "title": "Return of Assets",
+  "applicability": "Always applicable",
+  "line": 2093
+ },
+ {
+  "id": "M5.1.1",
+  "title": "Identification of Applicable Legislation",
+  "applicability": "Based on risk",
+  "line": 2151
+ },
+ {
+  "id": "M5.1.2",
+  "title": "Intellectual Property Rights (IPR)",
+  "applicability": "Based on risk",
+  "line": 2200
+ },
+ {
+  "id": "M5.1.3",
+  "title": "Protection of Organizational Records",
+  "applicability": "Based on risk",
+  "line": 2243
+ },
+ {
+  "id": "M5.1.4",
+  "title": "Data Protection and Privacy of Personal Information",
+  "applicability": "Based on risk",
+  "line": 2291
+ },
+ {
+  "id": "M5.2.1",
+  "title": "Information Security Compliance",
+  "applicability": "Always Applicable",
+  "line": 2355
+ },
+ {
+  "id": "M5.3.1",
+  "title": "Protection of information systems during audit testing",
+  "applicability": "Based on risk",
+  "line": 2400
+ },
+ {
+  "id": "M6.1.1",
+  "title": "Performance Evaluation Policy",
+  "applicability": "Based on Risk",
+  "line": 2451
+ },
+ {
+  "id": "M6.2.1",
+  "title": "Monitoring, Measurement, Analysis and Evaluation",
+  "applicability": "Always applicable",
+  "line": 2499
+ },
+ {
+  "id": "M6.2.2",
+  "title": "Internal Audits",
+  "applicability": "Always applicable",
+  "line": 2545
+ },
+ {
+  "id": "M6.2.3",
+  "title": "Management Review",
+  "applicability": "Always applicable",
+  "line": 2598
+ },
+ {
+  "id": "M6.3.1",
+  "title": "Nonconformity and Corrective Action",
+  "applicability": "Always applicable",
+  "line": 2669
+ },
+ {
+  "id": "M6.3.2",
+  "title": "Continual Improvement",
+  "applicability": "Always applicable",
+  "line": 2709
+ },
+ {
+  "id": "T1.1.1",
+  "title": "Information Asset Management Policy",
+  "applicability": "Based on Risk",
+  "line": 2751
+ },
+ {
+  "id": "T1.2.1",
+  "title": "Inventory of Information and other Associated",
+  "applicability": "Always Applicable",
+  "line": 2823
+ },
+ {
+  "id": "T1.2.2",
+  "title": "Acceptable Use of Information and other",
+  "applicability": "Based on Risk",
+  "line": 2877
+ },
+ {
+  "id": "T1.3.1",
+  "title": "Classification of Information",
+  "applicability": "Always Applicable",
+  "line": 2945
+ },
+ {
+  "id": "T1.3.2",
+  "title": "Labeling of Information",
+  "applicability": "Always Applicable",
+  "line": 3015
+ },
+ {
+  "id": "T1.3.3",
+  "title": "Handling of Information Assets",
+  "applicability": "Always Applicable",
+  "line": 3055
+ },
+ {
+  "id": "T1.3.4",
+  "title": "Information transfer",
+  "applicability": "Based on Risk",
+  "line": 3085
+ },
+ {
+  "id": "T1.3.5",
+  "title": "Information Leakage Protection",
+  "applicability": "Based on Risk",
+  "line": 3183
+ },
+ {
+  "id": "T1.3.6",
+  "title": "Information Deletion",
+  "applicability": "Always Applicable",
+  "line": 3232
+ },
+ {
+  "id": "T1.4.1",
+  "title": "Management of Removable Storage Media",
+  "applicability": "Based on Risk",
+  "line": 3296
+ },
+ {
+  "id": "T1.4.2",
+  "title": "Secure Re-use or Disposal of Storage Media",
+  "applicability": "Based on Risk",
+  "line": 3338
+ },
+ {
+  "id": "T1.5.1",
+  "title": "Security of User Endpoint Devices",
+  "applicability": "Always Applicable",
+  "line": 3395
+ },
+ {
+  "id": "T2.1.1",
+  "title": "Physical and Environmental Security Policy",
+  "applicability": "Always Applicable",
+  "line": 3486
+ },
+ {
+  "id": "T2.2.1",
+  "title": "Physical Security Perimeter",
+  "applicability": "Based on risk",
+  "line": 3530
+ },
+ {
+  "id": "T2.2.2",
+  "title": "Physical Entry Controls",
+  "applicability": "Based on risk",
+  "line": 3579
+ },
+ {
+  "id": "T2.2.3",
+  "title": "Securing offices, Rooms and Facilities",
+  "applicability": "Based on risk",
+  "line": 3630
+ },
+ {
+  "id": "T2.2.4",
+  "title": "Protecting Against External and Environmental Threats",
+  "applicability": "Based on risk",
+  "line": 3653
+ },
+ {
+  "id": "T2.2.5",
+  "title": "Protection of Secure Areas",
+  "applicability": "Based on risk",
+  "line": 3699
+ },
+ {
+  "id": "T2.3.1",
+  "title": "Equipment Siting and Protection",
+  "applicability": "Based on risk",
+  "line": 3784
+ },
+ {
+  "id": "T2.3.2",
+  "title": "Supporting Utilities",
+  "applicability": "Based on risk",
+  "line": 3818
+ },
+ {
+  "id": "T2.3.3",
+  "title": "Cabling Security",
+  "applicability": "Based on risk",
+  "line": 3843
+ },
+ {
+  "id": "T2.3.4",
+  "title": "Equipment Maintenance",
+  "applicability": "Based on risk",
+  "line": 3871
+ },
+ {
+  "id": "T2.3.5",
+  "title": "Security of Equipment off- Premises",
+  "applicability": "Based on risk",
+  "line": 3907
+ },
+ {
+  "id": "T2.3.6",
+  "title": "Secure Disposal or Re-Use of Equipment",
+  "applicability": "Based on risk",
+  "line": 3953
+ },
+ {
+  "id": "T2.3.7",
+  "title": "Clear Desk and Clear Screen Policy",
+  "applicability": "Based on risk",
+  "line": 3979
+ },
+ {
+  "id": "T3.1.1",
+  "title": "Configuration Management",
+  "applicability": "Always Applicable",
+  "line": 4054
+ },
+ {
+  "id": "T3.1.2",
+  "title": "Documented Operating Procedures",
+  "applicability": "Based on risk",
+  "line": 4113
+ },
+ {
+  "id": "T3.1.3",
+  "title": "Change Management",
+  "applicability": "Always Applicable",
+  "line": 4156
+ },
+ {
+  "id": "T3.1.4",
+  "title": "Separation of Development, Test and Operational",
+  "applicability": "Based on risk",
+  "line": 4194
+ },
+ {
+  "id": "T3.1.5",
+  "title": "Capacity Management",
+  "applicability": "Based on risk",
+  "line": 4237
+ },
+ {
+  "id": "T3.1.6",
+  "title": "Controls Against Malware",
+  "applicability": "Always Applicable",
+  "line": 4282
+ },
+ {
+  "id": "T3.1.7",
+  "title": "Information Backup",
+  "applicability": "Always Applicable",
+  "line": 4346
+ },
+ {
+  "id": "T3.1.8",
+  "title": "Control of Operational Software",
+  "applicability": "Based on risk",
+  "line": 4398
+ },
+ {
+  "id": "T3.2.1",
+  "title": "Monitoring Policy and Procedures",
+  "applicability": "Based on risk",
+  "line": 4480
+ },
+ {
+  "id": "T3.2.2",
+  "title": "Logging",
+  "applicability": "Always Applicable",
+  "line": 4512
+ },
+ {
+  "id": "T3.2.3",
+  "title": "Monitoring System Use",
+  "applicability": "Always Applicable",
+  "line": 4618
+ },
+ {
+  "id": "T3.2.4",
+  "title": "Clock Synchronization",
+  "applicability": "Based on risk",
+  "line": 4705
+ },
+ {
+  "id": "T3.3.1",
+  "title": "Threat Intelligence",
+  "applicability": "Based on risk",
+  "line": 4767
+ },
+ {
+  "id": "T3.3.2",
+  "title": "Management of Technical Vulnerabilities",
+  "applicability": "Always Applicable",
+  "line": 4816
+ },
+ {
+  "id": "T3.4.1",
+  "title": "Cryptography Governance",
+  "applicability": "Always Applicable",
+  "line": 4927
+ },
+ {
+  "id": "T3.4.2",
+  "title": "Data at Rest and in Motion",
+  "applicability": "Always Applicable",
+  "line": 4972
+ },
+ {
+  "id": "T3.4.3",
+  "title": "Key Management",
+  "applicability": "Always Applicable",
+  "line": 5062
+ },
+ {
+  "id": "T3.4.4",
+  "title": "Cryptographic Requirements in Post",
+  "applicability": "Based on risk",
+  "line": 5160
+ },
+ {
+  "id": "T4.1.1",
+  "title": "Network Controls",
+  "applicability": "Always Applicable",
+  "line": 5223
+ },
+ {
+  "id": "T4.1.2",
+  "title": "Security of Network Services",
+  "applicability": "Based on risk",
+  "line": 5303
+ },
+ {
+  "id": "T4.1.3",
+  "title": "Segregation in Networks",
+  "applicability": "Based on risk",
+  "line": 5355
+ },
+ {
+  "id": "T4.1.4",
+  "title": "Security of Wireless Networks",
+  "applicability": "Based on risk",
+  "line": 5396
+ },
+ {
+  "id": "T4.1.5",
+  "title": "Web Filtering",
+  "applicability": "Based on risk",
+  "line": 5456
+ },
+ {
+  "id": "T5.1.1",
+  "title": "Identity and Access Management Policy",
+  "applicability": "Based on risk",
+  "line": 5509
+ },
+ {
+  "id": "T5.2.1",
+  "title": "Identity Management",
+  "applicability": "Always Applicable",
+  "line": 5579
+ },
+ {
+  "id": "T5.2.2",
+  "title": "Access Rights",
+  "applicability": "Always Applicable",
+  "line": 5617
+ },
+ {
+  "id": "T5.2.3",
+  "title": "Privileged Access Rights",
+  "applicability": "Always Applicable",
+  "line": 5656
+ },
+ {
+  "id": "T5.2.4",
+  "title": "Review of User Access Rights",
+  "applicability": "Always Applicable",
+  "line": 5714
+ },
+ {
+  "id": "T5.3.1",
+  "title": "Secure Authentication",
+  "applicability": "Always Applicable",
+  "line": 5760
+ },
+ {
+  "id": "T5.3.2",
+  "title": "Information Access Restriction",
+  "applicability": "Based on risk",
+  "line": 5829
+ },
+ {
+  "id": "T5.3.3",
+  "title": "Remote Access",
+  "applicability": "Always Applicable",
+  "line": 5858
+ },
+ {
+  "id": "T5.3.4",
+  "title": "Use of privileged utility programs",
+  "applicability": "Based on risk",
+  "line": 5918
+ },
+ {
+  "id": "T5.4.1",
+  "title": "Allocation of Authentication Information",
+  "applicability": "Based on risk",
+  "line": 5961
+ },
+ {
+  "id": "T5.4.2",
+  "title": "User Responsibilities",
+  "applicability": "Based on risk",
+  "line": 5992
+ },
+ {
+  "id": "T5.4.3",
+  "title": "User Credentials Management System",
+  "applicability": "Always Applicable",
+  "line": 6028
+ },
+ {
+  "id": "T6.1.1",
+  "title": "Third Party Security Policy",
+  "applicability": "Based on Risk",
+  "line": 6073
+ },
+ {
+  "id": "T6.2.1",
+  "title": "Third-Party Risk Management",
+  "applicability": "Always applicable",
+  "line": 6108
+ },
+ {
+  "id": "T6.2.2",
+  "title": "Third party security assessment during",
+  "applicability": "Always applicable",
+  "line": 6168
+ },
+ {
+  "id": "T6.2.3",
+  "title": "Managing information security in the ICT supply",
+  "applicability": "Always applicable",
+  "line": 6193
+ },
+ {
+  "id": "T6.2.4",
+  "title": "Addressing information security within third party",
+  "applicability": "Always applicable",
+  "line": 6260
+ },
+ {
+  "id": "T6.2.5",
+  "title": "Monitoring, review, and change management of",
+  "applicability": "Always applicable",
+  "line": 6317
+ },
+ {
+  "id": "T7.1.1",
+  "title": "Information Systems Acquisition, Development",
+  "applicability": "Based on Risk",
+  "line": 6387
+ },
+ {
+  "id": "T7.2.1",
+  "title": "Application Security Requirements",
+  "applicability": "Always Applicable",
+  "line": 6451
+ },
+ {
+  "id": "T7.2.2",
+  "title": "Secure system engineering principles",
+  "applicability": "Based on risk",
+  "line": 6540
+ },
+ {
+  "id": "T7.3.1",
+  "title": "Secure Coding",
+  "applicability": "Based on risk",
+  "line": 6624
+ },
+ {
+  "id": "T7.3.2",
+  "title": "Outsourced Software Development",
+  "applicability": "Based on risk",
+  "line": 6728
+ },
+ {
+  "id": "T7.3.3",
+  "title": "Access Control to Program Source Code",
+  "applicability": "Based on risk",
+  "line": 6770
+ },
+ {
+  "id": "T7.4.1",
+  "title": "Change Control Procedures",
+  "applicability": "Based on risk",
+  "line": 6833
+ },
+ {
+  "id": "T7.4.2",
+  "title": "Protection of System Test Data",
+  "applicability": "Based on risk",
+  "line": 6884
+ },
+ {
+  "id": "T7.4.3",
+  "title": "Security testing in development and",
+  "applicability": "Based on risk",
+  "line": 6919
+ },
+ {
+  "id": "T8.1.1",
+  "title": "Information Security Incident Management",
+  "applicability": "Based on risk",
+  "line": 7002
+ },
+ {
+  "id": "T8.1.2",
+  "title": "Information Security Event Reporting",
+  "applicability": "Always Applicable",
+  "line": 7035
+ },
+ {
+  "id": "T8.2.1",
+  "title": "Incident Response Plan",
+  "applicability": "Always Applicable",
+  "line": 7082
+ },
+ {
+  "id": "T8.2.2",
+  "title": "Incident Classification",
+  "applicability": "Always Applicable",
+  "line": 7157
+ },
+ {
+  "id": "T8.2.3",
+  "title": "Incident Response Training",
+  "applicability": "Always Applicable",
+  "line": 7207
+ },
+ {
+  "id": "T8.2.4",
+  "title": "Incident Response Testing",
+  "applicability": "Always Applicable",
+  "line": 7225
+ },
+ {
+  "id": "T8.2.5",
+  "title": "Information Security Incident Documentation",
+  "applicability": "Always Applicable",
+  "line": 7247
+ },
+ {
+  "id": "T8.2.6",
+  "title": "Learning From Information Security Incidents",
+  "applicability": "Based on risk",
+  "line": 7265
+ },
+ {
+  "id": "T8.2.7",
+  "title": "Collection of Evidence",
+  "applicability": "Based on risk",
+  "line": 7305
+ },
+ {
+  "id": "T9.1.1",
+  "title": "ICT readiness for business continuity",
+  "applicability": "Always Applicable",
+  "line": 7374
+ },
+ {
+  "id": "T9.1.2",
+  "title": "Information security during disruption",
+  "applicability": "Based on risk",
+  "line": 7443
+ },
+ {
+  "id": "T9.2.1",
+  "title": "Testing, Maintaining and Re-Assessing Information",
+  "applicability": "Based on risk",
+  "line": 7482
+ }
+]

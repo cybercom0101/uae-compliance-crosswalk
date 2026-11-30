@@ -1,0 +1,358 @@
+{
+ "key": "dfsa",
+ "name": "DFSA",
+ "full": "DFSA Rulebook GEN 5.5 Cyber Risk Management",
+ "version": "VER62/01-24 (RMI361/2023)",
+ "publisher": "Dubai Financial Services Authority",
+ "controls": [
+  {
+   "id": "GEN 5.5.2",
+   "title": "Cyber Risk Management Framework",
+   "summary": "Establish and maintain a written Cyber Risk Management Framework, integrated with the firm's overall risk management",
+   "iso": [
+    {
+     "ref": "C.4.4",
+     "source": "community"
+    },
+    {
+     "ref": "C.6.1.1",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.1",
+     "source": "community"
+    }
+   ],
+   "coverage": "full",
+   "notes": []
+  },
+  {
+   "id": "GEN 5.5.3",
+   "title": "Third-party ICT services",
+   "summary": "Manage Third-Party Cyber Risk: contracts require compliance, incident notification, cooperation and verification; supervise providers; the firm stays fully responsible",
+   "iso": [
+    {
+     "ref": "A.5.19",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.20",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.21",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.22",
+     "source": "community"
+    }
+   ],
+   "coverage": "full",
+   "notes": [
+    "Guidance says self-verification by the provider is not enough"
+   ]
+  },
+  {
+   "id": "GEN 5.5.4",
+   "title": "Governance",
+   "summary": "Governing Body and senior management are ultimately responsible for the framework and for managing Cyber Risk",
+   "iso": [
+    {
+     "ref": "C.5.1",
+     "source": "community"
+    },
+    {
+     "ref": "C.5.3",
+     "source": "community"
+    },
+    {
+     "ref": "C.9.3",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.2",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.4",
+     "source": "community"
+    }
+   ],
+   "coverage": "full",
+   "notes": []
+  },
+  {
+   "id": "GEN 5.5.5",
+   "title": "Identification and assessment of Cyber Risk",
+   "summary": "Maintain an inventory of ICT assets and identify and assess Cyber Risk",
+   "iso": [
+    {
+     "ref": "C.6.1.2",
+     "source": "community"
+    },
+    {
+     "ref": "C.8.2",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.9",
+     "source": "community"
+    }
+   ],
+   "coverage": "full",
+   "notes": []
+  },
+  {
+   "id": "GEN 5.5.6",
+   "title": "Malware protection",
+   "summary": "Up-to-date anti-malware with regular definition updates",
+   "iso": [
+    {
+     "ref": "A.8.7",
+     "source": "community"
+    }
+   ],
+   "coverage": "full",
+   "notes": []
+  },
+  {
+   "id": "GEN 5.5.7",
+   "title": "Network security",
+   "summary": "Network perimeter security controls and network security monitoring",
+   "iso": [
+    {
+     "ref": "A.8.20",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.16",
+     "source": "community"
+    }
+   ],
+   "coverage": "full",
+   "notes": []
+  },
+  {
+   "id": "GEN 5.5.8",
+   "title": "Access rights",
+   "summary": "Access rights management on least privilege, prompt revocation, control of privileged access",
+   "iso": [
+    {
+     "ref": "A.5.15",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.18",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.2",
+     "source": "community"
+    }
+   ],
+   "coverage": "full",
+   "notes": []
+  },
+  {
+   "id": "GEN 5.5.9",
+   "title": "Authentication and encryption in use",
+   "summary": "Strong passwords; MFA for internet-accessible systems and privileged access; encryption between users and systems",
+   "iso": [
+    {
+     "ref": "A.5.17",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.5",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.24",
+     "source": "community"
+    }
+   ],
+   "coverage": "partial",
+   "notes": [
+    "MFA scope is explicit in GEN 5.5.9 and only implied in ISO"
+   ]
+  },
+  {
+   "id": "GEN 5.5.10",
+   "title": "Change management",
+   "summary": "Change management for ICT systems",
+   "iso": [
+    {
+     "ref": "A.8.32",
+     "source": "community"
+    }
+   ],
+   "coverage": "full",
+   "notes": []
+  },
+  {
+   "id": "GEN 5.5.11",
+   "title": "Patch management",
+   "summary": "Timely software updates and patching, critical patches prioritised",
+   "iso": [
+    {
+     "ref": "A.8.8",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.19",
+     "source": "community"
+    }
+   ],
+   "coverage": "full",
+   "notes": []
+  },
+  {
+   "id": "GEN 5.5.12",
+   "title": "Encryption",
+   "summary": "Encryption commensurate with the sensitivity of data",
+   "iso": [
+    {
+     "ref": "A.8.24",
+     "source": "community"
+    }
+   ],
+   "coverage": "full",
+   "notes": []
+  },
+  {
+   "id": "GEN 5.5.13",
+   "title": "Physical access",
+   "summary": "Physical access controls for data centres",
+   "iso": [
+    {
+     "ref": "A.7.1",
+     "source": "community"
+    },
+    {
+     "ref": "A.7.2",
+     "source": "community"
+    }
+   ],
+   "coverage": "full",
+   "notes": []
+  },
+  {
+   "id": "GEN 5.5.14",
+   "title": "Training and awareness",
+   "summary": "Cyber security training and awareness",
+   "iso": [
+    {
+     "ref": "A.6.3",
+     "source": "community"
+    }
+   ],
+   "coverage": "full",
+   "notes": []
+  },
+  {
+   "id": "GEN 5.5.15",
+   "title": "Resilience testing",
+   "summary": "Test resilience of systems, internet-facing systems at least annually",
+   "iso": [
+    {
+     "ref": "A.8.8",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.29",
+     "source": "community"
+    }
+   ],
+   "coverage": "partial",
+   "notes": [
+    "Annual minimum for internet-facing testing is regulator-specific"
+   ]
+  },
+  {
+   "id": "GEN 5.5.16",
+   "title": "Monitoring and detection",
+   "summary": "Continuous monitoring to detect Cyber Incidents with escalation",
+   "iso": [
+    {
+     "ref": "A.8.15",
+     "source": "community"
+    },
+    {
+     "ref": "A.8.16",
+     "source": "community"
+    },
+    {
+     "ref": "A.6.8",
+     "source": "community"
+    }
+   ],
+   "coverage": "full",
+   "notes": []
+  },
+  {
+   "id": "GEN 5.5.17",
+   "title": "Cyber Incident Response Plan",
+   "summary": "Written, regularly tested plan; reviewed at least annually and after a major incident",
+   "iso": [
+    {
+     "ref": "A.5.24",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.26",
+     "source": "community"
+    }
+   ],
+   "coverage": "partial",
+   "notes": [
+    "Annual review and post-incident review cadence is regulator-specific"
+   ]
+  },
+  {
+   "id": "GEN 5.5.18",
+   "title": "Response and recovery",
+   "summary": "Investigate potential or actual incidents, contain, respond and recover",
+   "iso": [
+    {
+     "ref": "A.5.25",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.26",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.27",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.28",
+     "source": "community"
+    }
+   ],
+   "coverage": "full",
+   "notes": []
+  },
+  {
+   "id": "GEN 5.5.19",
+   "title": "Notification",
+   "summary": "Notify the DFSA of a material Cyber Incident within 72 hours via the DFSA portal",
+   "iso": [
+    {
+     "ref": "A.5.5",
+     "source": "community"
+    },
+    {
+     "ref": "A.5.26",
+     "source": "community"
+    }
+   ],
+   "coverage": "gap",
+   "notes": [
+    "72-hour regulator notification has no ISO equivalent; A.5.5 only covers contact with authorities"
+   ]
+  }
+ ],
+ "mapping_basis": "Community mapping of Rules 5.5.2 to 5.5.19. Summaries are paraphrased; read the rulebook text."
+}

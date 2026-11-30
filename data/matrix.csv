@@ -1,0 +1,119 @@
+iso_ref,iso_title,UAE IA,ADHICS,CBUAE,DFSA
+C.4.1,Understanding the organization and its context,M1.1.1,,,
+C.4.2,Understanding the needs and expectations of interested parties,M1.1.1,,,
+C.4.3,Determining the scope of the ISMS,,,,
+C.4.4,Information security management system,,,,GEN 5.5.2
+C.5.1,Leadership and commitment,M1.1.2,,,GEN 5.5.4
+C.5.2,Policy,M1.2.1,,,
+C.5.3,"Organizational roles, responsibilities and authorities",M1.1.3,,,GEN 5.5.4
+C.6.1.1,Actions to address risks and opportunities - general,M2.1.1,,,GEN 5.5.2
+C.6.1.2,Information security risk assessment,M2.2.1; M2.2.2; M2.2.3,,Art 8.1.1,GEN 5.5.5
+C.6.1.3,Information security risk treatment,M2.3.1; M2.3.2; M2.3.3; M2.3.4,,Art 8.1.2,
+C.6.2,Information security objectives and planning to achieve them,M1.2.2,,,
+C.6.3,Planning of changes,,,,
+C.7.1,Resources,M1.3.1,,,
+C.7.2,Competence,,,,
+C.7.3,Awareness,M3.1.1; M3.2.1,,,
+C.7.4,Communication,M1.3.2,,,
+C.7.5,Documented information,M1.3.3,,,
+C.8.1,Operational planning and control,,,,
+C.8.2,Information security risk assessment,M2.4.1,,Art 8.1.1,GEN 5.5.5
+C.8.3,Information security risk treatment,M2.4.2,,Art 8.1.2,
+C.9.1,"Monitoring, measurement, analysis and evaluation",M6.1.1; M6.2.1,,Art 8.1.3,
+C.9.2,Internal audit,M6.2.2,,,
+C.9.3,Management review,M6.2.3,,,GEN 5.5.4
+C.10.1,Continual improvement,M6.3.2,,Art 8.1.4,
+C.10.2,Nonconformity and corrective action,M6.3.1,,,
+A.5.1,Policies for information security,M1.2.3; M4.2.1; T1.1.1; T2.1.1,HR 1.1; AM 1.1; PE 1.1; CO 1.1; DP 1.1,Art 8.1.2,GEN 5.5.2
+A.5.2,Information security roles and responsibilities,,DP 2.1,,GEN 5.5.4
+A.5.3,Segregation of duties,T5.2.2,HR 3.1; CO 1.1,,
+A.5.4,Management responsibilities,,HR 3.1,,GEN 5.5.4
+A.5.5,Contact with authorities,,,,GEN 5.5.19
+A.5.6,Contact with special interest groups,M1.3.5,IM 3.1,,
+A.5.7,Threat intelligence,T3.3.1,IM 3.1,Art 8.1.4; Art 8.7.3,
+A.5.8,Information security in project management,M1.3.4,SA 1.1,,
+A.5.9,Inventory of information and other associated assets,T1.1.1; T1.2.1,AM 1.1; AM 1.2; AM 2.1; AM 2.2; AM 2.3; AM 3.3,Art 8.6.3; Art 8.8,GEN 5.5.5
+A.5.10,Acceptable use of information and other associated assets,T1.2.2; T1.3.3,AM 1.2; AM 2.4; AM 4.1; CO 9.5,,
+A.5.11,Return of assets,M4.3.2,HR 4.2,,
+A.5.12,Classification of information,T1.3.1,AM 3.1; AM 3.2,Art 8.6.3,
+A.5.13,Labelling of information,T1.3.2,AM 3.1; AM 3.3,,
+A.5.14,Information transfer,T1.3.4,AC 3.3; CO 9.1; CO 9.2; CO 9.3; CO 9.4; CO 9.5; CO 9.6; CO 9.7; CO 11.1,,
+A.5.15,Access control,T5.1.1,AM 4.3; AC 1.1,Art 8.6.3,GEN 5.5.8
+A.5.16,Identity management,T5.2.1,AC 2.1; AC 6.2,Art 8.6.3,
+A.5.17,Authentication information,T5.4.1; T5.4.2; T5.4.3,AC 2.3,,GEN 5.5.9
+A.5.18,Access rights,T5.2.2; T5.2.4,HR 4.3; HR 4.4; AM 4.3; AC 2.2; AC 4.1,,GEN 5.5.8
+A.5.19,Information security in supplier relationships,T6.1.1; T6.2.1; T6.2.2,DP 1.6; TP 1.1,,GEN 5.5.3
+A.5.20,Addressing information security within supplier agreements,T6.2.4,DP 1.6; TP 2.1; SA 6.1,,GEN 5.5.3
+A.5.21,Managing information security in the ICT supply chain,T6.2.3,SA 6.1; SA 6.2; SA 6.3; SA 6.4,,GEN 5.5.3
+A.5.22,"Monitoring, review and change management of supplier services",T6.2.5,TP 2.2; TP 2.3,,GEN 5.5.3
+A.5.23,Information security for use of cloud services,,CS 1.1; CS 1.2,,
+A.5.24,Information security incident management planning and preparation,T8.1.1; T8.2.1,DP 1.7; IM 1.1; IM 2.1; IM 2.2; IM 2.4,Art 8.5; Art 8.6.7,GEN 5.5.17
+A.5.25,Assessment and decision on information security events,T8.2.2,IM 2.3,,GEN 5.5.18
+A.5.26,Response to information security incidents,T8.2.3; T8.2.4; T8.2.5,DP 1.7; IM 2.1,Art 8.6.7,GEN 5.5.17; GEN 5.5.18; GEN 5.5.19
+A.5.27,Learning from information security incidents,T8.2.6,IM 2.5,,GEN 5.5.18
+A.5.28,Collection of evidence,T8.2.7,IM 2.5,,GEN 5.5.18
+A.5.29,Information security during disruption,T9.1.2,SC 1.1; SC 2.2,Art 8.5; Art 8.6.7,
+A.5.30,ICT readiness for business continuity,T9.1.1; T9.2.1,SA 2.4; SC 1.1; SC 2.1; SC 2.2; SC 2.3,Art 8.5; Art 8.6.7,
+A.5.31,"Legal, statutory, regulatory and contractual requirements",M5.1.1,DP 1.3,Art 8.9; Art 8.10,
+A.5.32,Intellectual property rights,M5.1.2,,,
+A.5.33,Protection of records,M5.1.3,CO 5.2,,
+A.5.34,Privacy and protection of PII,M5.1.4,DP 1.1; DP 1.2; DP 1.3; DP 1.4; DP 1.5; DP 1.6; DP 1.7; DP 2.1; DP 3.1,,
+A.5.35,Independent review of information security,,,Art 8.1.3,
+A.5.36,"Compliance with policies, rules and standards for information security",M5.2.1,HR 3.1,,
+A.5.37,Documented operating procedures,T3.1.2,PE 3.2; CO 1.1; CO 2.2,,
+A.6.1,Screening,M4.1.1,HR 1.1; HR 2.1,,
+A.6.2,Terms and conditions of employment,M4.1.2,HR 1.1; HR 2.2,,
+A.6.3,"Information security awareness, education and training",M3.3.1; M3.3.2; M3.3.3; M3.3.4; M3.3.5; M3.4.1; M4.2.1,HR 3.2; HR 3.3; HR 3.4; SA 2.2,,GEN 5.5.14
+A.6.4,Disciplinary process,M4.2.2,HR 3.5,,
+A.6.5,Responsibilities after termination or change of employment,M4.3.1,HR 1.1; HR 4.1; HR 4.4,,
+A.6.6,Confidentiality or non-disclosure agreements,,HR 2.2; CO 9.3,,
+A.6.7,Remote working,T5.3.3,AM 2.5; AC 3.2,,
+A.6.8,Information security event reporting,T8.1.2,,,GEN 5.5.16
+A.7.1,Physical security perimeters,T2.1.1; T2.2.1,PE 1.1; PE 2.1,Art 8.6.3,GEN 5.5.13
+A.7.2,Physical entry,T2.2.2,PE 2.3; PE 2.6,,GEN 5.5.13
+A.7.3,"Securing offices, rooms and facilities",T2.2.3,PE 2.2,,
+A.7.4,Physical security monitoring,T2.2.3,,,
+A.7.5,Protecting against physical and environmental threats,T2.2.4,PE 2.5,,
+A.7.6,Working in secure areas,T2.2.5,PE 2.3; PE 2.4,,
+A.7.7,Clear desk and clear screen,T2.3.7,PE 3.5,,
+A.7.8,Equipment siting and protection,T2.3.1,PE 3.1,,
+A.7.9,Security of assets off-premises,T2.3.5,AM 4.7; PE 3.4,,
+A.7.10,Storage media,T1.4.1; T1.4.2,AM 4.2; AM 4.6; AM 4.7; CO 9.4,,
+A.7.11,Supporting utilities,T2.3.2,PE 3.1,,
+A.7.12,Cabling security,T2.3.3,PE 3.3,,
+A.7.13,Equipment maintenance,T2.3.4,PE 3.2,,
+A.7.14,Secure disposal or re-use of equipment,T1.4.2; T2.3.6,AM 5.1; AM 5.2,,
+A.8.1,User endpoint devices,T1.5.1,AM 2.5; AM 4.4; AC 3.1,,
+A.8.2,Privileged access rights,T5.2.3,AC 2.2,,GEN 5.5.8
+A.8.3,Information access restriction,T5.3.2,,,
+A.8.4,Access to source code,T7.3.3,SA 4.2,,
+A.8.5,Secure authentication,T5.3.1,AC 6.1; AC 6.2,,GEN 5.5.9
+A.8.6,Capacity management,T3.1.5,CO 3.1,Art 8.3,
+A.8.7,Protection against malware,T3.1.6,CO 4.1; CO 4.2,Art 8.5,GEN 5.5.6
+A.8.8,Management of technical vulnerabilities,T3.3.2,CO 7.1; CO 8.1; CO 8.2; SA 6.3,Art 8.1.3; Art 8.6.3; Art 8.6.6; Art 8.7.3; Art 8.8,GEN 5.5.11; GEN 5.5.15
+A.8.9,Configuration management,T3.1.1,AM 4.4; CO 2.1,,
+A.8.10,Information deletion,T1.3.6,AM 5.1,,
+A.8.11,Data masking,,DP 1.4,,
+A.8.12,Data leakage prevention,T1.3.5,CO 6.4,,
+A.8.13,Information backup,T3.1.7,CO 5.1; CO 5.2,Art 8.6.7,
+A.8.14,Redundancy of information processing facilities,,SA 2.4,Art 8.3; Art 8.6.7,
+A.8.15,Logging,T3.2.1; T3.2.2,CO 6.1; CO 6.2,,GEN 5.5.16
+A.8.16,Monitoring activities,T3.2.1; T3.2.3,CO 6.1,Art 8.5,GEN 5.5.7; GEN 5.5.16
+A.8.17,Clock synchronization,T3.2.4,CO 6.3,,
+A.8.18,Use of privileged utility programs,T5.3.4,AC 6.3,,
+A.8.19,Installation of software on operational systems,T3.1.8,CO 8.1; SA 4.1,Art 8.8,GEN 5.5.11
+A.8.20,Networks security,T4.1.1; T4.1.4,AM 4.5; AC 5.1; AC 5.2; AC 5.3; AC 5.4; AC 5.5; CO 12.1; CO 12.3,Art 8.3; Art 8.6.3,GEN 5.5.7
+A.8.21,Security of network services,T4.1.2,AC 5.1; CO 11.1,,
+A.8.22,Segregation of networks,T4.1.3,AM 4.5; AC 5.4; CO 12.2,,
+A.8.23,Web filtering,T4.1.5,CO 4.2,,
+A.8.24,Use of cryptography,T3.4.1; T3.4.2; T3.4.3; T3.4.4,AM 4.6; CO 9.7; SA 3.1,,GEN 5.5.9; GEN 5.5.12
+A.8.25,Secure development life cycle,T7.1.1,SA 1.1,,
+A.8.26,Application security requirements,T7.2.1,AC 3.3; CO 10.1; CO 10.2; CO 10.3; SA 2.1; SA 2.3,,
+A.8.27,Secure system architecture and engineering principles,T7.2.2,,,
+A.8.28,Secure coding,T7.3.1,SA 2.2; SA 2.3,,
+A.8.29,Security testing in development and acceptance,T7.4.3,CO 3.2,,GEN 5.5.15
+A.8.30,Outsourced development,T7.3.2,SA 5.1,,
+A.8.31,"Separation of development, test and production environments",T3.1.4,CO 2.4,,
+A.8.32,Change management,T3.1.3; T7.4.1,CO 2.3,Art 8.6.6,GEN 5.5.10
+A.8.33,Test information,T7.4.2,SA 4.2,,
+A.8.34,Protection of information systems during audit testing,M5.3.1,CO 7.2,,

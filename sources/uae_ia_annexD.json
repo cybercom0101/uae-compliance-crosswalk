@@ -1,0 +1,940 @@
+[
+ {
+  "id": "M1.1.1",
+  "name": "Understanding the Entity and its Context",
+  "iso": "Clause 4.1, Clause 4.2",
+  "nist": "PM-1, PM-11",
+  "isr": "None"
+ },
+ {
+  "id": "M1.1.2",
+  "name": "Leadership and Management Commitment",
+  "iso": "Clause 5.1",
+  "nist": "PM-2, PM-3, PM-29",
+  "isr": "1.1.1, 1.1.2, 1.1.3, 1.1.4"
+ },
+ {
+  "id": "M1.1.3",
+  "name": "Roles and Responsibilities for Information Security",
+  "iso": "Clause 5.3",
+  "nist": "All XX-1 controls, PM-2, PM-6, PM-29",
+  "isr": "1.1.5, 1.1.6, 1.1.7, 6.1.4"
+ },
+ {
+  "id": "M1.2.1",
+  "name": "Information Security Policy",
+  "iso": "Clause 5.2",
+  "nist": "All XX-1 controls",
+  "isr": "1.2.1, 1.2.2, 1.2.3, 1.3"
+ },
+ {
+  "id": "M1.2.2",
+  "name": "Information Security Objectives",
+  "iso": "Clause 6.2",
+  "nist": "PM-1, PM-3, PM-4, PM- 6, PM-9, PM-14, PM-28, PM-30, PM-31",
+  "isr": "All Domains"
+ },
+ {
+  "id": "M1.2.3",
+  "name": "Supporting Policies for Information Security",
+  "iso": "5.1",
+  "nist": "All XX-1 controls",
+  "isr": "1.3"
+ },
+ {
+  "id": "M1.3.1",
+  "name": "Resources",
+  "iso": "Clause 7.1",
+  "nist": "PM-3, PM-13",
+  "isr": "1.1.3"
+ },
+ {
+  "id": "M1.3.2",
+  "name": "Internal and External Communication",
+  "iso": "Clause 7.4",
+  "nist": "PM-1, PM-15, PM-28, PM-31",
+  "isr": "1.6"
+ },
+ {
+  "id": "M1.3.3",
+  "name": "Documentation",
+  "iso": "Clause 7.5",
+  "nist": "All XX-1 controls, CP-2, IR-8, PL-2, PM-4, PM-9, PM-28, PM-30, PM-31, SA-5",
+  "isr": "5.5"
+ },
+ {
+  "id": "M1.3.4",
+  "name": "Information security in project management",
+  "iso": "5.8",
+  "nist": "SA-3, SA-9, SA-15",
+  "isr": "1.1.3, 1.1.4"
+ },
+ {
+  "id": "M1.3.5",
+  "name": "Contact with Special Interest Groups",
+  "iso": "5.6",
+  "nist": "SI-5, PM-15",
+  "isr": "1.6"
+ },
+ {
+  "id": "M2.1.1",
+  "name": "Information Security Risk Management Policy",
+  "iso": "Clause 6.1.1",
+  "nist": "RA-1, PM-9",
+  "isr": "3.1"
+ },
+ {
+  "id": "M2.2.1",
+  "name": "Information Security Risk Identification",
+  "iso": "Clause 6.1.2",
+  "nist": "PM-9, PM-28, RA-3",
+  "isr": "3.1"
+ },
+ {
+  "id": "M2.2.2",
+  "name": "Information Security Risk Analysis",
+  "iso": "Clause 6.1.2",
+  "nist": "PM-9, PM-28, RA-3",
+  "isr": "3.2"
+ },
+ {
+  "id": "M2.2.3",
+  "name": "Information Security Risk Evaluation",
+  "iso": "Clause 6.1.2",
+  "nist": "PM-9, PM-28, RA-3",
+  "isr": "3.2"
+ },
+ {
+  "id": "M2.3.1",
+  "name": "Information Security Risk Treatment Options",
+  "iso": "Clause 6.1.3",
+  "nist": "RA-7",
+  "isr": "3.3, 3.4"
+ },
+ {
+  "id": "M2.3.2",
+  "name": "Identification of Controls",
+  "iso": "Clause 6.1.3",
+  "nist": "RA-7",
+  "isr": "3.3"
+ },
+ {
+  "id": "M2.3.3",
+  "name": "Risk Treatment Plan",
+  "iso": "Clause 6.1.3",
+  "nist": "RA-7",
+  "isr": "3.3, 3.4"
+ },
+ {
+  "id": "M2.3.4",
+  "name": "Statement of Applicability",
+  "iso": "Clause 6.1.3",
+  "nist": "None",
+  "isr": "3.2"
+ },
+ {
+  "id": "M2.4.1",
+  "name": "Information Security Risk Assessment Review and Update",
+  "iso": "Clause 8.2",
+  "nist": "None",
+  "isr": "3.3"
+ },
+ {
+  "id": "M2.4.2",
+  "name": "Risk Communication and Consultation",
+  "iso": "Clause 8.3",
+  "nist": "None",
+  "isr": "3.2"
+ },
+ {
+  "id": "M3.1.1",
+  "name": "Awareness and Training Policy",
+  "iso": "Clause 7.3",
+  "nist": "AT-1",
+  "isr": "1.4"
+ },
+ {
+  "id": "M3.2.1",
+  "name": "Awareness and Training Program",
+  "iso": "Clause 7.3",
+  "nist": "AT-2",
+  "isr": "1.4"
+ },
+ {
+  "id": "M3.3.1",
+  "name": "Training Needs",
+  "iso": "6.3",
+  "nist": "AT-3, CP-3, IR-2, PM-13",
+  "isr": "1.4"
+ },
+ {
+  "id": "M3.3.2",
+  "name": "Implementation Plan",
+  "iso": "6.3",
+  "nist": "AT-3, CP-3, IR-2, PM-13",
+  "isr": "1.4"
+ },
+ {
+  "id": "M3.3.3",
+  "name": "Training Execution",
+  "iso": "6.3",
+  "nist": "AT-3, CP-3, IR-2, PM-13",
+  "isr": "1.4"
+ },
+ {
+  "id": "M3.3.4",
+  "name": "Training Results",
+  "iso": "6.3",
+  "nist": "AT-3, AT-6",
+  "isr": "1.4"
+ },
+ {
+  "id": "M3.3.5",
+  "name": "Records Documentation",
+  "iso": "6.3",
+  "nist": "AT-4",
+  "isr": "1.4"
+ },
+ {
+  "id": "M3.4.1",
+  "name": "Awareness Campaign",
+  "iso": "6.3",
+  "nist": "AT-2",
+  "isr": "1.4"
+ },
+ {
+  "id": "M4.1.1",
+  "name": "Screening",
+  "iso": "6.1",
+  "nist": "PS-3, SA-21",
+  "isr": "10.1"
+ },
+ {
+  "id": "M4.1.2",
+  "name": "Terms and Conditions of Employment",
+  "iso": "6.2",
+  "nist": "PL-4, PS-6",
+  "isr": "1.5, 10.1"
+ },
+ {
+  "id": "M4.2.1",
+  "name": "Notification and Communication of Security Policies",
+  "iso": "None",
+  "nist": "PL-4, PS-6, PS-7, SA-9",
+  "isr": "10.2"
+ },
+ {
+  "id": "M4.2.2",
+  "name": "Disciplinary Process",
+  "iso": "6.4",
+  "nist": "PS-8",
+  "isr": "10.2"
+ },
+ {
+  "id": "M4.3.1",
+  "name": "Responsibilities after termination or change of employment",
+  "iso": "6.5",
+  "nist": "PS-4, PS-5",
+  "isr": "10.3"
+ },
+ {
+  "id": "M4.3.2",
+  "name": "Return of Assets",
+  "iso": "5.11",
+  "nist": "PS-4, PS-5",
+  "isr": "10.3"
+ },
+ {
+  "id": "M5.1.1",
+  "name": "Identification of Applicable Legislation",
+  "iso": "5.31",
+  "nist": "All XX-1 controls",
+  "isr": "11.1, 11.2"
+ },
+ {
+  "id": "M5.1.2",
+  "name": "Intellectual Property Rights (IPR)",
+  "iso": "5.32",
+  "nist": "CM-10",
+  "isr": "11.2"
+ },
+ {
+  "id": "M5.1.3",
+  "name": "Protection of Organizational Records",
+  "iso": "5.33",
+  "nist": "AC-3, AC-23, AU-9, AU- 10, CP-9, SC-8, SC-8(1), SC-13, SC-28, SC-28(1)",
+  "isr": "2.7, 5.5, 11.2"
+ },
+ {
+  "id": "M5.1.4",
+  "name": "Data Protection and Privacy of Personal Information",
+  "iso": "5.34",
+  "nist": "Appendix J Privacy controls",
+  "isr": "2.7, 11.3"
+ },
+ {
+  "id": "M5.2.1",
+  "name": "Information Security Compliance",
+  "iso": "5.36",
+  "nist": "All XX-1 controls, CA-2, CA-2(1), SA-11(3), CA-2",
+  "isr": "11.4"
+ },
+ {
+  "id": "M5.3.1",
+  "name": "Protection of information systems during audit testing",
+  "iso": "8.34",
+  "nist": "AU-9",
+  "isr": "1.1.8"
+ },
+ {
+  "id": "M6.1.1",
+  "name": "Performance Evaluation Policy",
+  "iso": "Clause 9",
+  "nist": "None",
+  "isr": "12.1"
+ },
+ {
+  "id": "M6.2.1",
+  "name": "Monitoring, Measurement, Analysis and Evaluation",
+  "iso": "Clause 9.1",
+  "nist": "CA-1, CA-7, PM-6, PM- 31",
+  "isr": "12.1, 12.2"
+ },
+ {
+  "id": "M6.2.2",
+  "name": "Internal Audits",
+  "iso": "Clause 9.2",
+  "nist": "CA-1, CA-2, CA-5, CA-7, PM-4",
+  "isr": "1.1.8, 11.5"
+ },
+ {
+  "id": "M6.2.3",
+  "name": "Management Review",
+  "iso": "Clause 9.3",
+  "nist": "CA-6, PM-1, PM-4, PM- 9, PM-10, PM-29",
+  "isr": "12.1, 12.2"
+ },
+ {
+  "id": "M6.3.1",
+  "name": "Nonconformity and Corrective Action",
+  "iso": "Clause 10.2",
+  "nist": "CA-5, PL-2, PM-4, PM- 31, RA-7",
+  "isr": "12.1"
+ },
+ {
+  "id": "M6.3.2",
+  "name": "Continual Improvement",
+  "iso": "Clause 10.1",
+  "nist": "PM-1, PM-9, PM-30, PM- 31",
+  "isr": "12.1"
+ },
+ {
+  "id": "T1.1.1",
+  "name": "Information Asset Management Policy",
+  "iso": "None",
+  "nist": "None",
+  "isr": "2.1"
+ },
+ {
+  "id": "T1.2.1",
+  "name": "Inventory of information and other Associated Assets",
+  "iso": "5.9",
+  "nist": "CM-8, PM-5",
+  "isr": "2.1, 2.2"
+ },
+ {
+  "id": "T1.2.2",
+  "name": "Acceptable Use of Information and other Associated Assets",
+  "iso": "5.1",
+  "nist": "AC-20, PL-4",
+  "isr": "2.6"
+ },
+ {
+  "id": "T1.3.1",
+  "name": "Classification of Information",
+  "iso": "5.12",
+  "nist": "RA-2",
+  "isr": "2.3, 13.2.2"
+ },
+ {
+  "id": "T1.3.2",
+  "name": "Labeling of Information",
+  "iso": "5.13",
+  "nist": "MP-3, PE-22",
+  "isr": "2.4"
+ },
+ {
+  "id": "T1.3.3",
+  "name": "Handling of Information Assets",
+  "iso": "5.1",
+  "nist": "MP-2, MP-4, MP-5, MP- 6, MP-7, PE-16, PE-18, PE- 20, SC-8, SC-28",
+  "isr": "2.4"
+ },
+ {
+  "id": "T1.3.4",
+  "name": "Information transfer",
+  "iso": "5.14",
+  "nist": "AC-4, AC-17, AC-18, AC-19, AC-20, CA-3, PE- 17, SC-7, SC-8, SC-15, PS-6, SA-9, SC-8",
+  "isr": "6.5, 6.5.1, 6.6, 6.12"
+ },
+ {
+  "id": "T1.3.5",
+  "name": "Information Leakage Protection",
+  "iso": "8.12",
+  "nist": "PE-19",
+  "isr": "2.7, 11.3"
+ },
+ {
+  "id": "T1.3.6",
+  "name": "Information deletion",
+  "iso": "8.1",
+  "nist": "None",
+  "isr": "2.5, 5.5"
+ },
+ {
+  "id": "T1.4.1",
+  "name": "Management of Removable Storage Media",
+  "iso": "7.1",
+  "nist": "MP-2, MP-4, MP-5, MP- 6, MP-7",
+  "isr": "6.8"
+ },
+ {
+  "id": "T1.4.2",
+  "name": "Secure Re-use or Disposal of Storage Media",
+  "iso": "7.1",
+  "nist": "MP-6",
+  "isr": "2.5, 6.8"
+ },
+ {
+  "id": "T1.5.1",
+  "name": "Security of User Endpoint Devices",
+  "iso": "8.1",
+  "nist": "AC-17, AC-18, AC-19, AC-3, PE-17, AC-11",
+  "isr": "5.2.6"
+ },
+ {
+  "id": "T2.1.1",
+  "name": "Physical and Environmental Security Policy",
+  "iso": "None",
+  "nist": "PE-1",
+  "isr": "9.1, 5.3.1, 6.10"
+ },
+ {
+  "id": "T2.2.1",
+  "name": "Physical Security Perimeter",
+  "iso": "7.1",
+  "nist": "PE-3",
+  "isr": "5.3.2"
+ },
+ {
+  "id": "T2.2.2",
+  "name": "Physical Entry Controls",
+  "iso": "7.2",
+  "nist": "PE-2, PE-3, PE-4, PE-5, PE-16",
+  "isr": "5.3.2, 5.4, 6.10"
+ },
+ {
+  "id": "T2.2.3",
+  "name": "Securing offices, Rooms and Facilities",
+  "iso": "7.3",
+  "nist": "PE-3, PE-5",
+  "isr": "9.3, 6.10"
+ },
+ {
+  "id": "T2.2.4",
+  "name": "Protecting Against External and Environmental Threats",
+  "iso": "7.5",
+  "nist": "CP-6, CP-7, PE-9, PE- 13, PE-14, PE-15, PE- 18, PE-19, PE-23",
+  "isr": "9.2, 6.10"
+ },
+ {
+  "id": "T2.2.5",
+  "name": "Protection of Secure Areas",
+  "iso": "7.6",
+  "nist": "AC-19(4), SC-42",
+  "isr": "9.3, 6.10"
+ },
+ {
+  "id": "T2.3.1",
+  "name": "Equipment Siting and Protection",
+  "iso": "7.8",
+  "nist": "PE-9, PE-13, PE-14, PE- 15, PE-18, PE-19, PE-23",
+  "isr": "9.4, 6.10"
+ },
+ {
+  "id": "T2.3.2",
+  "name": "Supporting Utilities",
+  "iso": "7.11",
+  "nist": "CP-8, PE-9, PE-10, PE- 11, PE-12, PE-14, PE-15",
+  "isr": "9.4, 6.10"
+ },
+ {
+  "id": "T2.3.3",
+  "name": "Cabling Security",
+  "iso": "7.12",
+  "nist": "PE-4, PE-9",
+  "isr": "9.4"
+ },
+ {
+  "id": "T2.3.4",
+  "name": "Equipment Maintenance",
+  "iso": "7.13",
+  "nist": "MA-2, MA-6",
+  "isr": "9.5"
+ },
+ {
+  "id": "T2.3.5",
+  "name": "Security of Equipment off- Premises",
+  "iso": "7.9",
+  "nist": "AC-19, AC-20, MP-5, PE-17, MA-2, MP-5, PE- 16",
+  "isr": "9.4"
+ },
+ {
+  "id": "T2.3.6",
+  "name": "Secure Disposal or Re-Use of Equipment",
+  "iso": "7.14",
+  "nist": "MP-6",
+  "isr": "9.4"
+ },
+ {
+  "id": "T2.3.7",
+  "name": "Clear Desk and Clear Screen Policy",
+  "iso": "7.7",
+  "nist": "AC-11, MP-2, MP-4",
+  "isr": "9.3"
+ },
+ {
+  "id": "T3.1.1",
+  "name": "Configuration Management",
+  "iso": "8.9",
+  "nist": "CM-1, CM-2, CM-3, CM- 6, CM-9",
+  "isr": "6.1.2"
+ },
+ {
+  "id": "T3.1.2",
+  "name": "Documented Operating Procedures",
+  "iso": "5.37",
+  "nist": "All XX-1 controls, SA-5",
+  "isr": "6.1.2"
+ },
+ {
+  "id": "T3.1.3",
+  "name": "Change Management",
+  "iso": "8.32",
+  "nist": "CM-3, CM-5, SA-10",
+  "isr": "6.1.3"
+ },
+ {
+  "id": "T3.1.4",
+  "name": "Separation of Development, Test and Operational Facilities",
+  "iso": "8.31",
+  "nist": "CM-4(1), CM-5",
+  "isr": "6.1.5"
+ },
+ {
+  "id": "T3.1.5",
+  "name": "Capacity Management",
+  "iso": "8.6",
+  "nist": "AU-4, CP-2(2), SC-5(2)",
+  "isr": "6.1.1"
+ },
+ {
+  "id": "T3.1.6",
+  "name": "Controls Against Malware",
+  "iso": "8.7",
+  "nist": "AT-2, SI-3",
+  "isr": "6.3"
+ },
+ {
+  "id": "T3.1.7",
+  "name": "Information Backup",
+  "iso": "8.13",
+  "nist": "CP-9",
+  "isr": "7.4.1, 7.4.2, 7.4.3"
+ },
+ {
+  "id": "T3.1.8",
+  "name": "Control of Operational Software",
+  "iso": "None",
+  "nist": "CM-5, CM-7(4), CM-7(5), CM-11",
+  "isr": "5.2.2, 5.2.3"
+ },
+ {
+  "id": "T3.2.1",
+  "name": "Monitoring Policy and Procedures",
+  "iso": "None",
+  "nist": "AU-1",
+  "isr": "6.9"
+ },
+ {
+  "id": "T3.2.2",
+  "name": "Logging",
+  "iso": "8.15",
+  "nist": "AU-3, AU-6, AU-11, AU- 12, AU-14, AU-9",
+  "isr": "5.6, 6.9, 6.10"
+ },
+ {
+  "id": "T3.2.3",
+  "name": "Monitoring System Use",
+  "iso": "8.16",
+  "nist": "AU-6, AU-7, SI-4",
+  "isr": "5.2.2, 6.9"
+ },
+ {
+  "id": "T3.2.4",
+  "name": "Clock Synchronization",
+  "iso": "8.17",
+  "nist": "AU-8",
+  "isr": "6.4"
+ },
+ {
+  "id": "T3.3.1",
+  "name": "Threat Intelligence",
+  "iso": "5.7",
+  "nist": "RA-10",
+  "isr": "3.1"
+ },
+ {
+  "id": "T3.3.2",
+  "name": "Management of Technical Vulnerabilities",
+  "iso": "8.8",
+  "nist": "RA-3, RA-5, SI-2, SI-5",
+  "isr": "8.6"
+ },
+ {
+  "id": "T3.4.1",
+  "name": "Cryptography Governance",
+  "iso": "8.24",
+  "nist": "IA-7, SC-12, SC-13, SC- 17",
+  "isr": "8.8"
+ },
+ {
+  "id": "T3.4.2",
+  "name": "Data at Rest and in Motion",
+  "iso": "8.24",
+  "nist": "SC-13",
+  "isr": "2.7 8.8"
+ },
+ {
+  "id": "T3.4.3",
+  "name": "Key Management",
+  "iso": "8.24",
+  "nist": "SC-12, SC-17",
+  "isr": "8.8"
+ },
+ {
+  "id": "T3.4.4",
+  "name": "Cryptographic Requirements in Post Quantum",
+  "iso": "8.24",
+  "nist": "None",
+  "isr": "None"
+ },
+ {
+  "id": "T4.1.1",
+  "name": "Network Controls",
+  "iso": "8.2",
+  "nist": "AC-3, AC-17, AC-18, AC-20, SC-7, SC-8, SC- 10",
+  "isr": "5.2.2, 6.4"
+ },
+ {
+  "id": "T4.1.2",
+  "name": "Security of Network Services",
+  "iso": "8.21",
+  "nist": "CA-3, SA-9",
+  "isr": "6.4"
+ },
+ {
+  "id": "T4.1.3",
+  "name": "Segregation in Networks",
+  "iso": "8.22",
+  "nist": "AC-4, SC-7",
+  "isr": "6.1.5, 6.4"
+ },
+ {
+  "id": "T4.1.4",
+  "name": "Security of Wireless Networks",
+  "iso": "None",
+  "nist": "AC-18",
+  "isr": "5.2.7, 6.4"
+ },
+ {
+  "id": "T4.1.5",
+  "name": "Web Filtering",
+  "iso": "8.23",
+  "nist": "SC-7",
+  "isr": "None"
+ },
+ {
+  "id": "T5.1.1",
+  "name": "Identity and Access Management Policy",
+  "iso": "None",
+  "nist": "AC-1",
+  "isr": "5.1"
+ },
+ {
+  "id": "T5.2.1",
+  "name": "Identity Management",
+  "iso": "5.16",
+  "nist": "AC-2",
+  "isr": "5.2, 5.2.1, 5.2.3, 5.5"
+ },
+ {
+  "id": "T5.2.2",
+  "name": "Access Rights",
+  "iso": "5.18",
+  "nist": "AC-2, IA-2, IA-4, IA-5, IA- 8",
+  "isr": "5.2, 5.2.1, 5.2.3, 5.2.4, 5.4, 5.5 6.1.4,"
+ },
+ {
+  "id": "T5.2.3",
+  "name": "Privileged Access Rights",
+  "iso": "8.2",
+  "nist": "AC-2, AC-3, AC-6, CM-5",
+  "isr": "5.2, 5.2.1, 5.2.3 5.2.4, 5.4, 5.5"
+ },
+ {
+  "id": "T5.2.4",
+  "name": "Review of User Access Rights",
+  "iso": "5.18",
+  "nist": "AC-2, PE-2",
+  "isr": "5.2, 5.2.1"
+ },
+ {
+  "id": "T5.3.1",
+  "name": "Secure Authentication",
+  "iso": "8.5",
+  "nist": "AC-7, AC-8, AC-9, IA-6",
+  "isr": "5.2.3, 5.2.4"
+ },
+ {
+  "id": "T5.3.2",
+  "name": "Information Access Restriction",
+  "iso": "8.3",
+  "nist": "AC-3, AC-24",
+  "isr": "5.2.1, 5.2.3, 5.2.4"
+ },
+ {
+  "id": "T5.3.3",
+  "name": "Remote Access",
+  "iso": "6.7",
+  "nist": "AC-17, AC-18, AC-20, CA-3, IA-2, IA-8",
+  "isr": "5.2.5"
+ },
+ {
+  "id": "T5.3.4",
+  "name": "Use of privileged utility programs",
+  "iso": "None",
+  "nist": "AC-3, AC-6",
+  "isr": "5.2.3"
+ },
+ {
+  "id": "T5.4.1",
+  "name": "Allocation of Authentication Information",
+  "iso": "5.17",
+  "nist": "IA-5",
+  "isr": "5.2.1"
+ },
+ {
+  "id": "T5.4.2",
+  "name": "User Responsibilities",
+  "iso": "5.17",
+  "nist": "IA-5",
+  "isr": "5.2.1"
+ },
+ {
+  "id": "T5.4.3",
+  "name": "User Credentials Management System",
+  "iso": "5.17",
+  "nist": "IA-5",
+  "isr": "5.2.1"
+ },
+ {
+  "id": "T6.1.1",
+  "name": "Third-Party Security Policy",
+  "iso": "None",
+  "nist": "SR-1",
+  "isr": "None"
+ },
+ {
+  "id": "T6.2.1",
+  "name": "Third-Party Risk Management",
+  "iso": "5.19",
+  "nist": "SR-2",
+  "isr": "1.7, 6.2"
+ },
+ {
+  "id": "T6.2.2",
+  "name": "Third party security assessment during onboarding",
+  "iso": "5.19",
+  "nist": "SR-6",
+  "isr": "1.7, 6.2"
+ },
+ {
+  "id": "T6.2.3",
+  "name": "Managing information security in the ICT supply chain",
+  "iso": "5.21",
+  "nist": "SR-3, SR-7, SR-9, SR- 10, SR-11",
+  "isr": "6.2"
+ },
+ {
+  "id": "T6.2.4",
+  "name": "Addressing information security within third party agreements",
+  "iso": "5.2",
+  "nist": "SA-4, SR-3",
+  "isr": "1.5, 1.7, 6.2, 13.2.4"
+ },
+ {
+  "id": "T6.2.5",
+  "name": "Monitoring, review, and change management of third party services",
+  "iso": "5.22",
+  "nist": "SA-9, SR-6,RA-9, SR-7",
+  "isr": "6.2"
+ },
+ {
+  "id": "T7.1.1",
+  "name": "Information Systems Acquisition, Development and Maintenance Policy",
+  "iso": "None",
+  "nist": "SA-3, SA-15, SA-17",
+  "isr": "6.1.6, 8.1.1"
+ },
+ {
+  "id": "T7.2.1",
+  "name": "Application Security Requirements",
+  "iso": "8.26",
+  "nist": "SA-4",
+  "isr": "6.1.6, 6.7, 6.7.1, 6.7.2, 8.1.2, 8.2"
+ },
+ {
+  "id": "T7.2.2",
+  "name": "Secure system engineering principles",
+  "iso": "8.27",
+  "nist": "SA-8",
+  "isr": "6.1.6, 8.3"
+ },
+ {
+  "id": "T7.3.1",
+  "name": "Secure Coding",
+  "iso": "8.28",
+  "nist": "SI-3",
+  "isr": "8.3, 8.4"
+ },
+ {
+  "id": "T7.3.2",
+  "name": "Outsourced Software Development",
+  "iso": "8.3",
+  "nist": "SA-4, SA-10, SA-11, SA- 15, SR-2, SR-4",
+  "isr": "8.5"
+ },
+ {
+  "id": "T7.3.3",
+  "name": "Access Control to Program Source Code",
+  "iso": "8.4",
+  "nist": "AC-3, AC-6, CM-5",
+  "isr": "8.4"
+ },
+ {
+  "id": "T7.4.1",
+  "name": "Change Control Procedures",
+  "iso": "8.32",
+  "nist": "CM-3, SA-10, SI-2",
+  "isr": "8.5"
+ },
+ {
+  "id": "T7.4.2",
+  "name": "Protection of System Test Data",
+  "iso": "8.33",
+  "nist": "SA-15(9)",
+  "isr": "8.4"
+ },
+ {
+  "id": "T7.4.3",
+  "name": "Security testing in development and acceptance",
+  "iso": "8.29",
+  "nist": "CM-3, CM-4, SI-2, CA-2, SA-11, SA-4, SR-5(2)",
+  "isr": "6.1.6, 8.6, 8.7"
+ },
+ {
+  "id": "T8.1.1",
+  "name": "Information Security Incident Management Policy",
+  "iso": "None",
+  "nist": "IR-1",
+  "isr": "4.1"
+ },
+ {
+  "id": "T8.1.2",
+  "name": "Information security event reporting",
+  "iso": "6.8",
+  "nist": "AU-6, IR-6, SI-2",
+  "isr": "4.2"
+ },
+ {
+  "id": "T8.2.1",
+  "name": "Incident Response Plan",
+  "iso": "5.24",
+  "nist": "IR-4, IR-7, IR-8",
+  "isr": "4.1"
+ },
+ {
+  "id": "T8.2.2",
+  "name": "Incident Classification",
+  "iso": "5.25",
+  "nist": "None",
+  "isr": "4.1"
+ },
+ {
+  "id": "T8.2.3",
+  "name": "Incident Response Training",
+  "iso": "5.26",
+  "nist": "IR-2",
+  "isr": "4.1"
+ },
+ {
+  "id": "T8.2.4",
+  "name": "Incident Response Testing",
+  "iso": "5.26",
+  "nist": "IR-3",
+  "isr": "4.1"
+ },
+ {
+  "id": "T8.2.5",
+  "name": "Information Security Incident Documentation",
+  "iso": "5.26",
+  "nist": "IR-5",
+  "isr": "4.4"
+ },
+ {
+  "id": "T8.2.6",
+  "name": "Learning From Information Security Incidents",
+  "iso": "5.27",
+  "nist": "IR-4",
+  "isr": "4.4, 4.5"
+ },
+ {
+  "id": "T8.2.7",
+  "name": "Collection of Evidence",
+  "iso": "5.28",
+  "nist": "AU-4, AU-9, AU-10(3), AU-11",
+  "isr": "4.3"
+ },
+ {
+  "id": "T9.1.1",
+  "name": "ICT readiness for business continuity",
+  "iso": "5.3",
+  "nist": "CP-2, CP-6, CP-7, CP-8, CP-9, CP-10, CP-11, CP-13",
+  "isr": "7.1, 7.2"
+ },
+ {
+  "id": "T9.1.2",
+  "name": "Information security during disruption",
+  "iso": "5.29",
+  "nist": "CP-2, CP-6, CP-7",
+  "isr": "7.3"
+ },
+ {
+  "id": "T9.2.1",
+  "name": "Testing, Maintaining and Re-Assessing Information Systems Continuity Plans",
+  "iso": "5.3",
+  "nist": "CP-4",
+  "isr": "7.5"
+ }
+]
